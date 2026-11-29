@@ -55,6 +55,7 @@ export const NAV: Record<Lang, NavText> = {
   cs: {
     home: "/",
     links: [
+      { href: "/kniha", label: "E-book" },
       { href: "/#prirucka", label: "Žraloci" },
       { href: "/#expedice", label: "Expedice" },
       { href: "/#music", label: "Hudba" },
