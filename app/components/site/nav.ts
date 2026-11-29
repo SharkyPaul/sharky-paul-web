@@ -149,6 +149,7 @@ export const NAV: Record<Lang, NavText> = {
         { href: "/en/dangerous-marine-animals-egypt", label: "Dangerous animals in Egypt" },
         { href: "/en/what-to-do-if-you-see-a-shark", label: "What to do if you see a shark" },
         { href: "/en/shark-myths", label: "Shark myths" },
+        { href: "/en/shark-repellents", label: "Shark repellents: what works" },
         { href: "/en/megalodon-shark", label: "Megalodon shark" },
         { href: "/en/uss-indianapolis", label: "USS Indianapolis: 4 days among sharks" },
         { href: "/en/app", label: "Sharky Paul app" },

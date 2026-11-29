@@ -8,7 +8,10 @@ export const metadata: Metadata = {
   title: "Odpuzovače žraloků: co funguje a co ne",
   description:
     "Fungují odpuzovače žraloků a magnetický náramek Sharkbanz? Vědci otestovali 5 výrobků na žralocích bílých. Měřitelně pomohl jen jeden a ani ten nic nezaručí.",
-  alternates: { canonical: "/odpuzovace-zraloku" },
+  alternates: {
+    canonical: "/odpuzovace-zraloku",
+    languages: { cs: "/odpuzovace-zraloku", en: "/en/shark-repellents" },
+  },
   openGraph: {
     type: "article",
     url: URL,
