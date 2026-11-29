@@ -264,6 +264,11 @@ h1,h2,h3{font-weight:500;}
 .hero-book-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#e8a35a;}
 .hero-book-title{font-size:17px;font-weight:600;line-height:1.25;}
 .hero-book-cta{font-size:14px;color:#d5e1e3;}
+@media (min-width:901px){
+.hero-book{position:absolute;top:118px;right:calc(var(--gutter) + 96px);z-index:3;margin-top:0;flex-direction:column;align-items:flex-start;gap:12px;padding:12px;width:200px;}
+.hero-book img{width:100%;}
+}
+@media (max-width:900px){.hero-book{margin:0 var(--gutter) 40px;}}
 .hero-media{position:relative;min-height:100%;overflow:hidden;}
 /* fotka se na okrajích rozpouští do pozadí stránky (maska místo tmavých přechodů) */
 .hero-media img{

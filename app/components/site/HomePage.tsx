@@ -41,17 +41,17 @@ export default function HomePage({ c }: { c: HomeContent }) {
                 {c.hero.ctaSecond}
               </a>
             </div>
-            {isCs && (
-              <a href="/kniha" className="hero-book" aria-label="Nový e-book Dovolená u moře bez průšvihu, 149 Kč">
-                <img src="/images/ebook/obalka-v3.jpg" alt="" width={800} height={1280} />
-                <span className="hero-book-txt">
-                  <span className="hero-book-kicker">Nový e-book · 149 Kč</span>
-                  <span className="hero-book-title">Dovolená u moře bez průšvihu</span>
-                  <span className="hero-book-cta">Koupit e-book →</span>
-                </span>
-              </a>
-            )}
           </div>
+          {isCs && (
+            <a href="/kniha" className="hero-book" aria-label="Nový e-book Dovolená u moře bez průšvihu, 149 Kč">
+              <img src="/images/ebook/obalka-v3.jpg" alt="" width={800} height={1280} />
+              <span className="hero-book-txt">
+                <span className="hero-book-kicker">Nový e-book · 149 Kč</span>
+                <span className="hero-book-title">Dovolená u moře bez průšvihu</span>
+                <span className="hero-book-cta">Koupit e-book →</span>
+              </span>
+            </a>
+          )}
           {/* Úvod: celoplošná smyčka s vlastním záběrem; při posunu se obraz přibližuje a tmavne jako při ponoru (jen CSS) */}
           <div className="hero-media hero-video" aria-hidden="true">
             <picture>
