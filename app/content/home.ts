@@ -290,7 +290,7 @@ const csRaw: HomeContent = {
       { name: "Egyptské byliny", desc: "Sušené byliny a koření z oáz a trhů Horního Egypta.", state: "Skladem" },
       { name: "Jasmínový olej z Egypta", desc: "100% přírodní jasmínový olej a mentolové krystaly z egyptských trhů.", state: "Skladem" },
       { name: "Signature parfém", desc: "Oceánsko-orientální vůně podle vlastní receptury.", state: "Limitovaně" },
-      { name: "E-book: Dovolená u moře bez průšvihu", desc: "Šnorchlování, žraloci, první pomoc u moře a respekt k útesu (72 stran, česky). 10 Kč z každého kusu jde na ochranu žraloků.", state: "Brzy" },
+      { name: "E-book: Dovolená u moře bez průšvihu", desc: "Šnorchlování, žraloci, první pomoc u moře a respekt k útesu (70 stran, česky). 10 Kč z každého kusu jde na ochranu žraloků.", state: "Skladem" },
       { name: "Dřevo a nábytek z Bali", desc: "Ručně vyráběný nábytek a dekorace z tropického dřeva.", state: "Připravujeme" },
       { name: "Vanilka z Madagaskaru", desc: "Pravé vanilkové lusky přímo od pěstitelů.", state: "Připravujeme" },
       { name: "Šafrán z Maroka", desc: "Ruční sklizeň v malých šaržích z marockých polí.", state: "Připravujeme" },
