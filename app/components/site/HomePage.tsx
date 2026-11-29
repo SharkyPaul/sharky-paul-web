@@ -10,6 +10,8 @@ import SiteHeader from "./SiteHeader";
 import VideoFacade from "./VideoFacade";
 
 const SPOTIFY_ARTIST = "2GHTzhhq2NyBqjfnpyXTme";
+// Kolekce je zatím skrytá, na jejím místě je e-book. Pro návrat přepni na true (a vrať odkazy v nav.ts).
+const SHOW_COLLECTION = false;
 
 // Úvodní stránka: jedna myšlenka na obrazovku. Pořadí: úvod → rozcestník → čísla → příběh → žraloci
 // → expedice → hudba → spolupráce → kolekce. Bloky s třídou "reveal" se při posunu jemně objeví (jen CSS).
@@ -300,7 +302,64 @@ export default function HomePage({ c }: { c: HomeContent }) {
           </div>
         </section>
 
-        {/* kolekce */}
+        {/* e-book (zatím místo kolekce, jen česky) */}
+        {isCs && (
+          <section className="sec" id="ebook" aria-labelledby="ebook-title">
+            <div className="wrap">
+              <div className="sec-head reveal">
+                <div>
+                  <p className="kicker">E-book</p>
+                  <h2 className="sec-title" id="ebook-title">
+                    Dovolená u moře bez průšvihu
+                  </h2>
+                </div>
+                <p>
+                  První pomoc u moře, žraloci bez hysterie, bezpečné šnorchlování a top destinace. PDF, 70 stran,
+                  česky.
+                </p>
+              </div>
+
+              <div className="products">
+                <a href="/kniha" className="product-img reveal">
+                  <img
+                    src="/images/ebook/obalka-v3.jpg"
+                    alt="Obálka e-booku Dovolená u moře bez průšvihu – Sharky Paul"
+                    width={800}
+                    height={1280}
+                    loading="lazy"
+                    style={{ aspectRatio: "800 / 1280" }}
+                  />
+                </a>
+
+                <article className="product reveal">
+                  <span className="drop-state">149 Kč · PDF ke stažení hned po zaplacení</span>
+                  <h3>Co v knize najdeš</h3>
+                  <p>
+                    Silné krvácení a škrtidlo, bodnutí odrancem a perutýnem, medúzy, tonutí a resuscitace. Kteří
+                    žraloci žijí tam, kam jezdíš, a jak se chovat, když nějakého potkáš. Vybavení, proudy, panika
+                    a nouzové signály. Rudé moře, Maledivy, Azory, Jadran a Filipíny.
+                  </p>
+                  <p>10 Kč z každého prodaného kusu posílám na ochranu žraloků.</p>
+                  <a href="/kup" className="btn solid">
+                    Koupit e-book
+                  </a>
+                  <p>
+                    <a href="/kniha" className="link">
+                      Víc o knize
+                    </a>
+                    {" · "}
+                    <a href="/tahak" className="link">
+                      Tahák první pomoci zdarma
+                    </a>
+                  </p>
+                </article>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* kolekce – zatím skrytá (SHOW_COLLECTION) */}
+        {SHOW_COLLECTION && (
         <section className="sec" id="kolekce" aria-labelledby="coll-title">
           <div className="wrap">
             <div className="sec-head reveal">
@@ -359,6 +418,7 @@ export default function HomePage({ c }: { c: HomeContent }) {
             </details>
           </div>
         </section>
+        )}
       </main>
 
       <SiteFooter lang={c.lang} />
