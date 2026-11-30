@@ -160,6 +160,19 @@ export default function StepArticle({ c }: { c: StepContent }) {
           </a>
         </section>
 
+        {c.lang === "cs" && c.guideUrl !== "/kup" && !c.url.endsWith("/kniha") && (
+          <section className="article-guide">
+            <h2>E-book: Dovolená u moře bez průšvihu</h2>
+            <p>
+              Jedeš k moři? Bezpečné šnorchlování, žraloci bez strašení, první pomoc u moře a moje nejlepší destinace.
+              70 stran s mými fotkami z vody, PDF hned po zaplacení.
+            </p>
+            <a href="/kniha" className="btn">
+              Prohlédnout e-book
+            </a>
+          </section>
+        )}
+
         <ShareButtons url={c.url} text={c.shareText} lang={c.lang} />
 
         {c.related && c.related.length > 0 && (
