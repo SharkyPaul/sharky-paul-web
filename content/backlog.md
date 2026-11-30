@@ -9,7 +9,7 @@
 - [x] Největší bílí žraloci světa (Deep Blue a další) / The biggest great white sharks ever recorded — /nejvetsi-bili-zraloci, /en/biggest-great-white-sharks
 - [x] Grónský žralok: nejdéle žijící obratlovec / Greenland shark: the longest-living vertebrate — /gronsky-zralok, /en/greenland-shark
 - [x] Nebezpečná zvířata u pláží v Egyptě: na co šlapeš / Dangerous marine animals on Egypt's beaches: what you step on — /nebezpecna-morska-zvirata-egypt, /en/dangerous-marine-animals-egypt
-- [ ] Jak žralok vnímá svět: 6 smyslů / How sharks sense the world: 6 senses
+- [x] Jak žralok vnímá svět: 6 smyslů / How sharks sense the world: 6 senses — /jak-zralok-vnima-svet, /en/how-sharks-sense-the-world
 - [ ] Šnorchlování v Rudém moři bezpečně / Safe snorkelling in the Red Sea
 - [ ] Žraloci v Rudém moři: které druhy můžeš potkat / Sharks of the Red Sea: species you may meet
 - [ ] Proč oceán potřebuje žraloky / Why the ocean needs sharks

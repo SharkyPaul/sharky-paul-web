@@ -164,9 +164,21 @@ const csRaw: HomeContent = {
     shareText: "Příručka zdarma: Jak se chovat bezpečně v přítomnosti žraloků 🦈",
     reads: [
       {
+        href: "/jak-zralok-vnima-svet",
+        title: "Jak žralok vnímá svět: 6 smyslů",
+        text: "Ucítí kapku krve na kilometry? Ne. Sluch, čich, zrak a elektrorecepce bez mýtů. Novinka.",
+        go: "Číst článek",
+      },
+      {
+        href: "/odpuzovace-zraloku",
+        title: "Odpuzovače žraloků: co funguje",
+        text: "Vědci otestovali 5 odpuzovačů na žralocích bílých. Měřitelně pomohl jen jeden.",
+        go: "Číst článek",
+      },
+      {
         href: "/gronsky-zralok",
         title: "Grónský žralok: starší než USA",
-        text: "Nejdéle žijící obratlovec: nejméně 272 let, roste pod 1 cm ročně. Novinka.",
+        text: "Nejdéle žijící obratlovec: nejméně 272 let, roste pod 1 cm ročně.",
         go: "Číst článek",
       },
       {
@@ -396,9 +408,21 @@ export const en: HomeContent = {
     shareText: "Free shark safety guide 🦈",
     reads: [
       {
+        href: "/en/how-sharks-sense-the-world",
+        title: "How sharks sense the world: 6 senses",
+        text: "Can they smell a drop of blood a mile away? No. Hearing, smell, vision and electroreception without the myths. New.",
+        go: "Read the article",
+      },
+      {
+        href: "/en/shark-repellents",
+        title: "Shark repellents: what works",
+        text: "Scientists tested 5 deterrents on white sharks. Only one made a measurable difference.",
+        go: "Read the article",
+      },
+      {
         href: "/en/greenland-shark",
         title: "Greenland shark: older than the USA",
-        text: "The longest-living vertebrate: at least 272 years, growing under 1 cm a year. New.",
+        text: "The longest-living vertebrate: at least 272 years, growing under 1 cm a year.",
         go: "Read the article",
       },
       {
