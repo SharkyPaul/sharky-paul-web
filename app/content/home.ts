@@ -164,9 +164,15 @@ const csRaw: HomeContent = {
     shareText: "Příručka zdarma: Jak se chovat bezpečně v přítomnosti žraloků 🦈",
     reads: [
       {
+        href: "/proc-ocean-potrebuje-zraloky",
+        title: "Proč oceán potřebuje žraloky",
+        text: "Od roku 1970 ubylo 71 % oceánských žraloků a rejnoků. Co to znamená pro útes, na kterém šnorchluješ. Novinka.",
+        go: "Číst článek",
+      },
+      {
         href: "/jak-zralok-vnima-svet",
         title: "Jak žralok vnímá svět: 6 smyslů",
-        text: "Ucítí kapku krve na kilometry? Ne. Sluch, čich, zrak a elektrorecepce bez mýtů. Novinka.",
+        text: "Ucítí kapku krve na kilometry? Ne. Sluch, čich, zrak a elektrorecepce bez mýtů.",
         go: "Číst článek",
       },
       {
@@ -408,9 +414,15 @@ export const en: HomeContent = {
     shareText: "Free shark safety guide 🦈",
     reads: [
       {
+        href: "/en/why-the-ocean-needs-sharks",
+        title: "Why the ocean needs sharks",
+        text: "Oceanic sharks and rays have declined by 71% since 1970. What it means for the reef you snorkel on. New.",
+        go: "Read the article",
+      },
+      {
         href: "/en/how-sharks-sense-the-world",
         title: "How sharks sense the world: 6 senses",
-        text: "Can they smell a drop of blood a mile away? No. Hearing, smell, vision and electroreception without the myths. New.",
+        text: "Can they smell a drop of blood a mile away? No. Hearing, smell, vision and electroreception without the myths.",
         go: "Read the article",
       },
       {

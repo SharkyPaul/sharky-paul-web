@@ -12,7 +12,7 @@
 - [x] Jak žralok vnímá svět: 6 smyslů / How sharks sense the world: 6 senses — /jak-zralok-vnima-svet, /en/how-sharks-sense-the-world
 - [ ] Šnorchlování v Rudém moři bezpečně / Safe snorkelling in the Red Sea
 - [ ] Žraloci v Rudém moři: které druhy můžeš potkat / Sharks of the Red Sea: species you may meet
-- [ ] Proč oceán potřebuje žraloky / Why the ocean needs sharks
+- [x] Proč oceán potřebuje žraloky / Why the ocean needs sharks — /proc-ocean-potrebuje-zraloky, /en/why-the-ocean-needs-sharks (1. 12.)
 - [x] Odpuzovače žraloků: co funguje a co ne — /odpuzovace-zraloku (CZ 28. 11.), /en/shark-repellents (EN 29. 11.) / Shark repellents: what works and what doesn't
 - [ ] První kroky po kousnutí žralokem / First steps after a shark bite
 - [ ] Respect the Locals: etika potápění a cestování / Respect the Locals: diving and travel ethics

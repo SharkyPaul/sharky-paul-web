@@ -6,8 +6,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Datum poslední skutečné změny obsahu (z historie gitu). Při úpravě stránky datum aktualizuj.
   const d = (iso: string) => new Date(`${iso}T00:00:00Z`);
   return [
-    { url: `${SITE}/`, lastModified: d("2026-11-30"), changeFrequency: "weekly", priority: 1, alternates: { languages: { cs: `${SITE}/`, en: `${SITE}/en` } } },
-    { url: `${SITE}/en`, lastModified: d("2026-11-30"), changeFrequency: "weekly", priority: 0.9, alternates: { languages: { cs: `${SITE}/`, en: `${SITE}/en` } } },
+    { url: `${SITE}/`, lastModified: d("2026-12-01"), changeFrequency: "weekly", priority: 1, alternates: { languages: { cs: `${SITE}/`, en: `${SITE}/en` } } },
+    { url: `${SITE}/en`, lastModified: d("2026-12-01"), changeFrequency: "weekly", priority: 0.9, alternates: { languages: { cs: `${SITE}/`, en: `${SITE}/en` } } },
     { url: `${SITE}/myty-o-zralocich`, lastModified: d("2026-11-09"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/myty-o-zralocich`, en: `${SITE}/en/shark-myths` } } },
     { url: `${SITE}/en/shark-myths`, lastModified: d("2026-11-09"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/myty-o-zralocich`, en: `${SITE}/en/shark-myths` } } },
     { url: `${SITE}/co-delat-kdyz-potkas-zraloka`, lastModified: d("2026-11-09"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/co-delat-kdyz-potkas-zraloka`, en: `${SITE}/en/what-to-do-if-you-see-a-shark` } } },
@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/odpuzovace-zraloku`, lastModified: d("2026-11-29"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/odpuzovace-zraloku`, en: `${SITE}/en/shark-repellents` } } },
     { url: `${SITE}/en/shark-repellents`, lastModified: d("2026-11-29"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/odpuzovace-zraloku`, en: `${SITE}/en/shark-repellents` } } },
     { url: `${SITE}/jak-zralok-vnima-svet`, lastModified: d("2026-11-30"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/jak-zralok-vnima-svet`, en: `${SITE}/en/how-sharks-sense-the-world` } } },
+    { url: `${SITE}/proc-ocean-potrebuje-zraloky`, lastModified: d("2026-12-01"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/proc-ocean-potrebuje-zraloky`, en: `${SITE}/en/why-the-ocean-needs-sharks` } } },
+    { url: `${SITE}/en/why-the-ocean-needs-sharks`, lastModified: d("2026-12-01"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/proc-ocean-potrebuje-zraloky`, en: `${SITE}/en/why-the-ocean-needs-sharks` } } },
     { url: `${SITE}/en/how-sharks-sense-the-world`, lastModified: d("2026-11-30"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/jak-zralok-vnima-svet`, en: `${SITE}/en/how-sharks-sense-the-world` } } },
     { url: `${SITE}/zralok-tygri`, lastModified: d("2026-11-17"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE}/pirati-z-karibiku`, lastModified: d("2026-11-08"), changeFrequency: "monthly", priority: 0.8 },
