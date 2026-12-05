@@ -42,13 +42,22 @@ export default function HomePage({ c }: { c: HomeContent }) {
               </a>
             </div>
           </div>
-          {isCs && (
+          {isCs ? (
             <a href="/kniha" className="hero-book" aria-label="Nový e-book Dovolená u moře bez průšvihu, 149 Kč">
               <img src="/images/ebook/obalka-v3.jpg" alt="" width={800} height={1280} />
               <span className="hero-book-txt">
                 <span className="hero-book-kicker">Nový e-book · 149 Kč</span>
                 <span className="hero-book-title">Dovolená u moře bez průšvihu</span>
                 <span className="hero-book-cta">Koupit e-book →</span>
+              </span>
+            </a>
+          ) : (
+            <a href="/en/book" className="hero-book" aria-label="New e-book: Sea Holiday Survival Guide">
+              <img src="/images/ebook/cover-en.jpg" alt="" width={800} height={1280} />
+              <span className="hero-book-txt">
+                <span className="hero-book-kicker">New e-book · PDF</span>
+                <span className="hero-book-title">Sea Holiday Survival Guide</span>
+                <span className="hero-book-cta">Get the e-book →</span>
               </span>
             </a>
           )}
@@ -360,6 +369,56 @@ export default function HomePage({ c }: { c: HomeContent }) {
                     {" · "}
                     <a href="/tahak" className="link">
                       Tahák první pomoci zdarma
+                    </a>
+                  </p>
+                </article>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {!isCs && (
+          <section className="sec" id="ebook" aria-labelledby="ebook-title">
+            <div className="wrap">
+              <div className="sec-head reveal">
+                <div>
+                  <p className="kicker">E-book</p>
+                  <h2 className="sec-title" id="ebook-title">
+                    Sea Holiday Survival Guide
+                  </h2>
+                </div>
+                <p>
+                  First aid by the sea, sharks without the hype, safe snorkelling and top destinations. PDF, 72 pages,
+                  in English.
+                </p>
+              </div>
+
+              <div className="products">
+                <a href="/en/book" className="product-img reveal">
+                  <img
+                    src="/images/ebook/cover-en.jpg"
+                    alt="Sea Holiday Survival Guide – e-book cover, Sharky Paul"
+                    width={800}
+                    height={1280}
+                    loading="lazy"
+                    style={{ aspectRatio: "800 / 1280" }}
+                  />
+                </a>
+
+                <article className="product reveal">
+                  <span className="drop-state">PDF download right after payment</span>
+                  <h3>What's inside</h3>
+                  <p>
+                    Severe bleeding and tourniquets, stonefish and lionfish stings, jellyfish, drowning and CPR. Which
+                    sharks live where you travel and what to do if you meet one. Gear, currents, panic and emergency
+                    signals. The Red Sea, the Maldives, the Azores, the Adriatic and the Philippines.
+                  </p>
+                  <a href="/en/buy" className="btn solid">
+                    Buy the e-book
+                  </a>
+                  <p>
+                    <a href="/en/book" className="link">
+                      More about the book
                     </a>
                   </p>
                 </article>
