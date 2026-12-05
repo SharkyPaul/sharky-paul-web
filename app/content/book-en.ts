@@ -2,7 +2,7 @@ import type { StepContent } from "../components/StepArticle";
 
 // English sales page for "Sea Holiday Survival Guide" (EN edition of the Czech e-book V31).
 // Payhip product link for the English edition. While empty, /en/buy shows "coming soon".
-export const PAYHIP_URL_EN = "";
+export const PAYHIP_URL_EN = "https://payhip.com/b/8uRmI";
 
 export const bookEn: StepContent = {
   lang: "en",
