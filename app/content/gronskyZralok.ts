@@ -10,6 +10,7 @@ const SOURCES = [
   { name: "Virginia Institute of Marine Science – Old and cold: extreme longevity in Greenland sharks (2016)", url: "https://www.vims.edu/newsandevents/topstories/2016/greenland_sharks.php" },
   { name: "NOAA Ocean Service – How long do Greenland sharks live?", url: "https://oceanservice.noaa.gov/facts/greenland-shark.html" },
   { name: "UC Irvine (EurekAlert, 2026) – zrak grónského žraloka, Nature Communications", url: "https://www.eurekalert.org/news-releases/1111542" },
+  { name: "Florida Museum of Natural History – Greenland shark (Somniosus microcephalus)", url: "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/greenland-shark/" },
 ];
 
 export const gronskyZralokCs: StepContent = {
@@ -20,9 +21,10 @@ export const gronskyZralokCs: StepContent = {
   homeUrl: "/",
   homeLabel: "Domů",
   eyebrow: "Sharky Paul · Žraloci · Giganti oceánu",
-  title: "Grónský žralok: nejdéle žijící obratlovec na Zemi",
-  lead: "Plave pomaleji než chodec, roste méně než centimetr za rok a nejstarší zkoumaná samice mohla být starší než Spojené státy. Co o grónském žralokovi skutečně víme, jak vědci určili jeho věk a co je jen přehnaná zkratka z internetu.",
+  title: "Žralok grónský: nejdéle žijící obratlovec na Zemi",
+  lead: "Žralok grónský (Somniosus microcephalus) plave pomaleji než chodec, roste méně než centimetr za rok a nejstarší zkoumaná samice mohla být starší než Spojené státy. Co o grónském žralokovi skutečně víme, jak vědci určili jeho věk a co je jen přehnaná zkratka z internetu.",
   datePublished: "2026-11-23",
+  dateModified: "2026-12-06",
   steps: [
     {
       title: "Jak se určuje věk žraloka bez kostí",
@@ -100,6 +102,10 @@ export const gronskyZralokCs: StepContent = {
       a: "Není. Studie z roku 2026 v Nature Communications nenašla na sítnici známky degenerace, oči jsou přizpůsobené velmi slabému světlu.",
     },
     {
+      q: "Jak se žralok grónský jmenuje latinsky?",
+      a: "Somniosus microcephalus. Somniosus odkazuje ke spánku, tedy k jeho pomalému pohybu, a microcephalus znamená „malá hlava“.",
+    },
+    {
       q: "Kde grónský žralok žije?",
       a: "V chladných vodách severního Atlantiku a Arktidy. Je to jediný žralok, který snese Severní ledový oceán po celý rok, a potápí se až do 2 200 metrů.",
     },
@@ -133,8 +139,9 @@ export const gronskyZralokEn: StepContent = {
   homeLabel: "Home",
   eyebrow: "Sharky Paul · Sharks · Ocean giants",
   title: "Greenland Shark: The Longest-Living Vertebrate on Earth",
-  lead: "It swims slower than you walk, grows less than a centimetre a year, and the oldest female studied may have been older than the United States. What we actually know about the Greenland shark, how scientists worked out its age, and which internet shortcuts go too far.",
+  lead: "The Greenland shark (Somniosus microcephalus) swims slower than you walk, grows less than a centimetre a year, and the oldest female studied may have been older than the United States. What we actually know about the Greenland shark, how scientists worked out its age, and which internet shortcuts go too far.",
   datePublished: "2026-11-23",
+  dateModified: "2026-12-06",
   steps: [
     {
       title: "How do you age a shark without bones?",
@@ -210,6 +217,10 @@ export const gronskyZralokEn: StepContent = {
     {
       q: "Is the Greenland shark blind?",
       a: "No. A 2026 study in Nature Communications found no signs of retinal degeneration; the eyes are adapted to very low light.",
+    },
+    {
+      q: "What is the Greenland shark's scientific name?",
+      a: "Somniosus microcephalus. Somniosus refers to sleep, describing its sluggish movement, and microcephalus means 'small head'.",
     },
     {
       q: "Where do Greenland sharks live?",
