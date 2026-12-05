@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const d = (iso: string) => new Date(`${iso}T00:00:00Z`);
   return [
     { url: `${SITE}/`, lastModified: d("2026-12-01"), changeFrequency: "weekly", priority: 1, alternates: { languages: { cs: `${SITE}/`, en: `${SITE}/en` } } },
-    { url: `${SITE}/en`, lastModified: d("2026-12-01"), changeFrequency: "weekly", priority: 0.9, alternates: { languages: { cs: `${SITE}/`, en: `${SITE}/en` } } },
+    { url: `${SITE}/en`, lastModified: d("2026-12-06"), changeFrequency: "weekly", priority: 0.9, alternates: { languages: { cs: `${SITE}/`, en: `${SITE}/en` } } },
     { url: `${SITE}/myty-o-zralocich`, lastModified: d("2026-11-09"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/myty-o-zralocich`, en: `${SITE}/en/shark-myths` } } },
     { url: `${SITE}/en/shark-myths`, lastModified: d("2026-11-09"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/myty-o-zralocich`, en: `${SITE}/en/shark-myths` } } },
     { url: `${SITE}/co-delat-kdyz-potkas-zraloka`, lastModified: d("2026-11-09"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/co-delat-kdyz-potkas-zraloka`, en: `${SITE}/en/what-to-do-if-you-see-a-shark` } } },
