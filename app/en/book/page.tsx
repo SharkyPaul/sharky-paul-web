@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Sea Holiday Survival Guide – e-book by Sharky Paul",
   description:
     "First aid at sea, sharks without the hysteria, venomous sea creatures, safe snorkelling and top destinations. 72-page PDF e-book by diver Sharky Paul.",
-  alternates: { canonical: "/en/book", languages: { cs: "/kniha", en: "/en/book" } },
+  alternates: { canonical: "/en/book", languages: { cs: "/kniha", en: "/en/book", "x-default": "/en/book" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/en/book",

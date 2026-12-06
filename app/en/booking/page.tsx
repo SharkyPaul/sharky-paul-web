@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Book Sharky Paul: DJ Sets, Shark Nights, Content",
   description:
     "Book Sharky Paul for your hotel, resort, beach club or dive centre: Afro Tribal Bounce DJ sets, family 'Shark Night' talks for Czech & Slovak guests.",
-  alternates: { canonical: "/en/booking", languages: { en: "/en/booking", cs: "/booking" } },
+  alternates: { canonical: "/en/booking", languages: { en: "/en/booking", cs: "/booking", "x-default": "/en/booking" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/en/booking",

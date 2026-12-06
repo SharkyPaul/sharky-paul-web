@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Media kit Sharky Paul: dosah, UGC, spolupráce",
   description:
     "Media kit Sharky Paula pro hotely, potápěčská centra a cestovní kanceláře: 3,6 milionu zhlédnutí na TikToku (1,6 milionu za poslední rok).",
-  alternates: { canonical: "/media-kit", languages: { cs: "/media-kit", en: "/en/media-kit" } },
+  alternates: { canonical: "/media-kit", languages: { cs: "/media-kit", en: "/en/media-kit", "x-default": "/en/media-kit" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/media-kit",

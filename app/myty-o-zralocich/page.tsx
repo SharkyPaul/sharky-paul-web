@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "9 mýtů o žralocích a co je pravda",
   description:
     "Ucítí žralok kapku krve na kilometry? Pomůže oční kontakt nebo úder do žaber? Fakta podle odborných zdrojů. Sharky Paul vyvrací nejčastější mýty o žralocích.",
-  alternates: { canonical: "/myty-o-zralocich", languages: { cs: "/myty-o-zralocich", en: "/en/shark-myths" } },
+  alternates: { canonical: "/myty-o-zralocich", languages: { cs: "/myty-o-zralocich", en: "/en/shark-myths", "x-default": "/en/shark-myths" } },
   openGraph: {
     type: "article",
     url: URL,

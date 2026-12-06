@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Jak daleko žralok slyší a ucítí krev? Vidí barvy? Co jsou Lorenziniho ampule? 6 smyslů žraloka podle ověřených zdrojů a proč je kapka krve na kilometry mýtus.",
   alternates: {
     canonical: "/jak-zralok-vnima-svet",
-    languages: { cs: "/jak-zralok-vnima-svet", en: "/en/how-sharks-sense-the-world" },
+    languages: { cs: "/jak-zralok-vnima-svet", en: "/en/how-sharks-sense-the-world", "x-default": "/en/how-sharks-sense-the-world" },
   },
   openGraph: {
     type: "article",

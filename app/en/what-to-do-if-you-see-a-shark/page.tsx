@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Met a shark while diving or snorkelling? Stay calm, keep watching it and leave the water smoothly.",
   alternates: {
     canonical: "/en/what-to-do-if-you-see-a-shark",
-    languages: { en: "/en/what-to-do-if-you-see-a-shark", cs: "/co-delat-kdyz-potkas-zraloka" },
+    languages: { en: "/en/what-to-do-if-you-see-a-shark", cs: "/co-delat-kdyz-potkas-zraloka", "x-default": "/en/what-to-do-if-you-see-a-shark" },
   },
   openGraph: {
     type: "article",

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Jak dlouho žije žralok grónský (Somniosus microcephalus)? Nejméně 272 let, nejstarší samice 392 ± 120 let. Jak vědci určili věk, proč roste 1 cm za rok a jestli je slepý. Ověřená fakta se zdroji.",
   alternates: {
     canonical: "/gronsky-zralok",
-    languages: { cs: "/gronsky-zralok", en: "/en/greenland-shark" },
+    languages: { cs: "/gronsky-zralok", en: "/en/greenland-shark", "x-default": "/en/greenland-shark" },
   },
   openGraph: {
     type: "article",

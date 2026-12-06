@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Aplikace: co dělat při setkání se žralokem",
   description:
     "Postup při setkání se žralokem, kontrolní seznam před vstupem do vody, tísňová čísla a příručka Prevence. Ulož si aplikaci na plochu, funguje i bez signálu.",
-  alternates: { canonical: "/aplikace", languages: { cs: "/aplikace", en: "/en/app" } },
+  alternates: { canonical: "/aplikace", languages: { cs: "/aplikace", en: "/en/app", "x-default": "/en/app" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/aplikace",

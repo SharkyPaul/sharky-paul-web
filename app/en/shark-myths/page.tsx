@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "9 Shark Myths People Still Believe",
   description:
     "Can a shark smell a drop of blood miles away? Does eye contact or punching the gills keep you safe? Evidence-based answers from Sharky Paul.",
-  alternates: { canonical: "/en/shark-myths", languages: { en: "/en/shark-myths", cs: "/myty-o-zralocich" } },
+  alternates: { canonical: "/en/shark-myths", languages: { en: "/en/shark-myths", cs: "/myty-o-zralocich", "x-default": "/en/shark-myths" } },
   openGraph: {
     type: "article",
     url: URL,

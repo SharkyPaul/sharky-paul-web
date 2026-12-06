@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "How long do Greenland sharks live? At least 272 years; the oldest female was 392 ± 120. How scientists dated them, why they grow 1 cm a year and whether they are blind. Fact-checked, with sources.",
   alternates: {
     canonical: "/en/greenland-shark",
-    languages: { en: "/en/greenland-shark", cs: "/gronsky-zralok" },
+    languages: { en: "/en/greenland-shark", cs: "/gronsky-zralok", "x-default": "/en/greenland-shark" },
   },
   openGraph: {
     type: "article",

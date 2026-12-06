@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Part of every e-book goes to shark conservation | Sharky Paul",
   description:
     "Transparent donation log: $0.50 from every English e-book (CZK 10 from every Czech one) goes to shark conservation through Be Sea. Every donation published with date and amount.",
-  alternates: { canonical: "/en/donations", languages: { cs: "/dary", en: "/en/donations" } },
+  alternates: { canonical: "/en/donations", languages: { cs: "/dary", en: "/en/donations", "x-default": "/en/donations" } },
   openGraph: {
     type: "article",
     url: "https://www.sharkypaul.com/en/donations",

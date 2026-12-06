@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "What you step on in Egypt: stonefish, lionfish, stingrays, sea urchins, fire coral, cone snails and moray eels.",
   alternates: {
     canonical: "/en/dangerous-marine-animals-egypt",
-    languages: { en: "/en/dangerous-marine-animals-egypt", cs: "/nebezpecna-morska-zvirata-egypt" },
+    languages: { en: "/en/dangerous-marine-animals-egypt", cs: "/nebezpecna-morska-zvirata-egypt", "x-default": "/en/dangerous-marine-animals-egypt" },
   },
   openGraph: {
     type: "article",

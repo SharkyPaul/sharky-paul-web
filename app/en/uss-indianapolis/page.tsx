@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "The true story of USS Indianapolis: Little Boy cargo, sunk in 12 minutes, 4 days in the water and oceanic whitetip sharks. Fact vs myth, with period photos and sources.",
   alternates: {
     canonical: "/en/uss-indianapolis",
-    languages: { en: "/en/uss-indianapolis", cs: "/uss-indianapolis" },
+    languages: { en: "/en/uss-indianapolis", cs: "/uss-indianapolis", "x-default": "/en/uss-indianapolis" },
   },
   openGraph: {
     type: "article",

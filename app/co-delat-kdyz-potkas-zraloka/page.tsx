@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Žralok při potápění nebo šnorchlování? Zachovej klid, sleduj ho a plynule opusť vodu. Krok za krokem podle Florida Museum a NSW SharkSmart: znaky vzrušení.",
   alternates: {
     canonical: "/co-delat-kdyz-potkas-zraloka",
-    languages: { cs: "/co-delat-kdyz-potkas-zraloka", en: "/en/what-to-do-if-you-see-a-shark" },
+    languages: { cs: "/co-delat-kdyz-potkas-zraloka", en: "/en/what-to-do-if-you-see-a-shark", "x-default": "/en/what-to-do-if-you-see-a-shark" },
   },
   openGraph: {
     type: "article",

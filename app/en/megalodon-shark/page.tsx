@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Is megalodon still alive? When the megalodon shark lived, how big it was, why it went extinct and why it can't hide in the Mariana Trench. Facts from the Natural History Museum.",
   alternates: {
     canonical: "/en/megalodon-shark",
-    languages: { en: "/en/megalodon-shark", cs: "/zralok-megalodon" },
+    languages: { en: "/en/megalodon-shark", cs: "/zralok-megalodon", "x-default": "/en/megalodon-shark" },
   },
   openGraph: {
     type: "article",

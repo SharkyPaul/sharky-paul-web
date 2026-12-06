@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "How far can a shark hear and smell blood? Can sharks see colour? What are the ampullae of Lorenzini? A shark's 6 senses from verified sources, and why the drop-of-blood story is a myth.",
   alternates: {
     canonical: "/en/how-sharks-sense-the-world",
-    languages: { en: "/en/how-sharks-sense-the-world", cs: "/jak-zralok-vnima-svet" },
+    languages: { en: "/en/how-sharks-sense-the-world", cs: "/jak-zralok-vnima-svet", "x-default": "/en/how-sharks-sense-the-world" },
   },
   openGraph: {
     type: "article",

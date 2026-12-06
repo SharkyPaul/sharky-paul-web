@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Skutečný příběh USS Indianapolis: náklad pro bombu Little Boy, potopení za 12 minut, 4 dny ve vodě a žraloci longimanus. Co je pravda a co mýtus, s dobovými fotkami a zdroji.",
   alternates: {
     canonical: "/uss-indianapolis",
-    languages: { cs: "/uss-indianapolis", en: "/en/uss-indianapolis" },
+    languages: { cs: "/uss-indianapolis", en: "/en/uss-indianapolis", "x-default": "/en/uss-indianapolis" },
   },
   openGraph: {
     type: "article",

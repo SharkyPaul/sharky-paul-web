@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Sharky Paul", url: SITE }],
   creator: "Sharky Paul",
-  alternates: { canonical: "/", languages: { cs: "/", en: "/en", "x-default": "/" } },
+  alternates: { canonical: "/", languages: { cs: "/", en: "/en", "x-default": "/en" } },
   openGraph: {
     type: "website",
     url: SITE,

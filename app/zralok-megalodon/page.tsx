@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Žije megalodon ještě? Kdy žil, jak velký byl, proč vyhynul a proč nemůže žít v Mariánském příkopu. Fakta z Natural History Museum.",
   alternates: {
     canonical: "/zralok-megalodon",
-    languages: { cs: "/zralok-megalodon", en: "/en/megalodon-shark" },
+    languages: { cs: "/zralok-megalodon", en: "/en/megalodon-shark", "x-default": "/en/megalodon-shark" },
   },
   openGraph: {
     type: "article",

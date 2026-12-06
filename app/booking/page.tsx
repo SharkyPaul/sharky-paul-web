@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Booking: DJ a přednášky o žralocích",
   description:
     "Objednej si Sharky Paula: DJ sety Afro Tribal Bounce, večery „Shark Night“ o žralocích pro hosty hotelů.",
-  alternates: { canonical: "/booking", languages: { cs: "/booking", en: "/en/booking" } },
+  alternates: { canonical: "/booking", languages: { cs: "/booking", en: "/en/booking", "x-default": "/en/booking" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/booking",

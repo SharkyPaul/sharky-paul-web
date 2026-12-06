@@ -6,7 +6,7 @@ const DESC =
 export const metadata: Metadata = {
   title: { absolute: "Sharky Paul – Respect the Locals | Sharks, Diving, Red Sea" },
   description: DESC,
-  alternates: { canonical: "/en", languages: { cs: "/", en: "/en", "x-default": "/" } },
+  alternates: { canonical: "/en", languages: { cs: "/", en: "/en", "x-default": "/en" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/en",

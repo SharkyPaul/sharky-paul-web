@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Media Kit – Sharky Paul: reach, UGC, partnerships",
   description:
     "Sharky Paul media kit for hotels, resorts, dive centres and travel agencies: 3.6M+ TikTok views (1.6M in the past year), 37K Instagram followers.",
-  alternates: { canonical: "/en/media-kit", languages: { en: "/en/media-kit", cs: "/media-kit" } },
+  alternates: { canonical: "/en/media-kit", languages: { en: "/en/media-kit", cs: "/media-kit", "x-default": "/en/media-kit" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/en/media-kit",

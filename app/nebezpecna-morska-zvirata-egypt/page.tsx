@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Na co v Egyptě šlapeš: odranec, perutýn, rejnok, ježovky, ohnivý korál, homolice a muréna. Jak se jim vyhnout u pláže v Rudém moři a první pomoc podle DAN.",
   alternates: {
     canonical: "/nebezpecna-morska-zvirata-egypt",
-    languages: { cs: "/nebezpecna-morska-zvirata-egypt", en: "/en/dangerous-marine-animals-egypt" },
+    languages: { cs: "/nebezpecna-morska-zvirata-egypt", en: "/en/dangerous-marine-animals-egypt", "x-default": "/en/dangerous-marine-animals-egypt" },
   },
   openGraph: {
     type: "article",

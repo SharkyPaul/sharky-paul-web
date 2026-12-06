@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "10 Kč z každého e-booku na ochranu žraloků",
   description:
     "Transparentní přehled darů: z každého prodaného e-booku Sharky Paula jde 10 Kč na ochranu žraloků přes Be Sea. Každý dar zveřejněný s datem a částkou.",
-  alternates: { canonical: "/dary", languages: { cs: "/dary", en: "/en/donations" } },
+  alternates: { canonical: "/dary", languages: { cs: "/dary", en: "/en/donations", "x-default": "/en/donations" } },
   openGraph: {
     type: "article",
     url: "https://www.sharkypaul.com/dary",

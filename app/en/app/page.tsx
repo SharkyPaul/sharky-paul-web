@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Sharky Paul app: what to do if you meet a shark",
   description:
     "What to do when you meet a shark, a checklist before you get in the water, emergency numbers and a safety guide.",
-  alternates: { canonical: "/en/app", languages: { en: "/en/app", cs: "/aplikace" } },
+  alternates: { canonical: "/en/app", languages: { en: "/en/app", cs: "/aplikace", "x-default": "/en/app" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/en/app",

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Jak velký je největší žralok bílý? Deep Blue, rekord 6,1 m z Kanady a proč 10metroví bílí žraloci nejsou doloženi. Ověřená fakta s odkazy na zdroje.",
   alternates: {
     canonical: "/nejvetsi-bili-zraloci",
-    languages: { cs: "/nejvetsi-bili-zraloci", en: "/en/biggest-great-white-sharks" },
+    languages: { cs: "/nejvetsi-bili-zraloci", en: "/en/biggest-great-white-sharks", "x-default": "/en/biggest-great-white-sharks" },
   },
   openGraph: {
     type: "article",

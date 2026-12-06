@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "E-book Dovolená u moře bez průšvihu | Sharky Paul",
   description:
     "E-book od Sharky Paula: první pomoc u moře, žraloci bez hysterie, jedovatí tvorové, bezpečné šnorchlování a destinace. 70 stran, PDF, česky.",
-  alternates: { canonical: "/kniha", languages: { cs: "/kniha", en: "/en/book" } },
+  alternates: { canonical: "/kniha", languages: { cs: "/kniha", en: "/en/book", "x-default": "/en/book" } },
   openGraph: {
     type: "website",
     url: "https://www.sharkypaul.com/kniha",

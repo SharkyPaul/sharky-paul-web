@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "How big is the biggest great white shark? Deep Blue, the 6.1 m Canadian record and why 10-metre great whites are not documented. Fact-checked, with sources.",
   alternates: {
     canonical: "/en/biggest-great-white-sharks",
-    languages: { en: "/en/biggest-great-white-sharks", cs: "/nejvetsi-bili-zraloci" },
+    languages: { en: "/en/biggest-great-white-sharks", cs: "/nejvetsi-bili-zraloci", "x-default": "/en/biggest-great-white-sharks" },
   },
   openGraph: {
     type: "article",

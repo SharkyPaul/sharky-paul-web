@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Do shark repellents and the SharkBanz magnetic bracelet work? Scientists tested 5 products on white sharks. Only one made a measurable difference, and none guarantees safety.",
   alternates: {
     canonical: "/en/shark-repellents",
-    languages: { en: "/en/shark-repellents", cs: "/odpuzovace-zraloku" },
+    languages: { en: "/en/shark-repellents", cs: "/odpuzovace-zraloku", "x-default": "/en/shark-repellents" },
   },
   openGraph: {
     type: "article",

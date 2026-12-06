@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Why are sharks important to the ocean? They help keep coral reefs and seagrass in balance. Oceanic sharks and rays have declined by 71% since 1970. Facts from NOAA and studies in Nature and Current Biology.",
   alternates: {
     canonical: "/en/why-the-ocean-needs-sharks",
-    languages: { en: "/en/why-the-ocean-needs-sharks", cs: "/proc-ocean-potrebuje-zraloky" },
+    languages: { en: "/en/why-the-ocean-needs-sharks", cs: "/proc-ocean-potrebuje-zraloky", "x-default": "/en/why-the-ocean-needs-sharks" },
   },
   openGraph: {
     type: "article",
