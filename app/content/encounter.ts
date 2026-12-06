@@ -111,6 +111,8 @@ const SOURCES_ENCOUNTEREN = [
   { name: "Florida Museum / ISAF – quick tips", url: "https://www.floridamuseum.ufl.edu/shark-attacks/reduce-risk/quick-tips/" },
   { name: "NSW SharkSmart – Staying safe", url: "https://www.sharksmart.nsw.gov.au/staying-safe" },
   { name: "Queensland SharkSmart – tips", url: "https://www.daf.qld.gov.au/news-media/campaigns/sharksmart/education/tips" },
+  { name: "Florida Museum – Shark attack FAQ (types of attacks)", url: "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-attack-faq/" },
+  { name: "Florida Museum – Great hammerhead (Sphyrna mokarran) species profile", url: "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sphyrna-mokarran/" },
 ];
 
 export const encounterEn: StepContent = {
@@ -121,9 +123,10 @@ export const encounterEn: StepContent = {
   homeUrl: "/en",
   homeLabel: "Home",
   eyebrow: "Sharky Paul · Respect the Locals",
-  title: "What to Do If You See a Shark",
-  lead: "Most shark encounters end with the shark checking you out and swimming away. What matters is how you react. Here is a step-by-step approach based on advice from the Florida Museum (ISAF) and Australia's SharkSmart programme.",
+  title: "What to Do If You See a Shark While Snorkelling or Diving",
+  lead: "Snorkelling, diving or swimming – most shark encounters end with the shark checking you out and swimming away. What matters is how you react. Here is a step-by-step approach based on advice from the Florida Museum (ISAF) and Australia's SharkSmart programme.",
   datePublished: "2026-10-30",
+  dateModified: "2026-12-06",
   steps: [
     {
       title: "Stay calm and hold your position",
@@ -150,6 +153,14 @@ export const encounterEn: StepContent = {
       text: "If a shark repeatedly approaches or acts erratically, end the dive. Swim smoothly with minimal splashing and noise, keep watching the shark and keep your buddy close. On a patrolled beach, tell a lifeguard.",
     },
     {
+      title: "If it circles or bumps you: get out now",
+      text: "A shark that circles you and then bumps you with its head or body is not just curious. The Florida Museum describes 'bump-and-bite' attacks exactly this way: the shark circles, bumps the person and then bites. Don't wait to see what happens next – face the shark, keep your buddy close and leave the water smoothly.",
+    },
+    {
+      title: "If you see a hammerhead",
+      text: "Seeing a hammerhead on a dive is a highlight, not an emergency. According to the Florida Museum, all hammerhead species together account for 17 recorded unprovoked attacks and none were fatal. It still advises treating the great hammerhead with respect and caution because of its size. Follow the same rules: stay calm, keep your distance, never chase it for a photo. The great hammerhead is Critically Endangered on the IUCN Red List.",
+    },
+    {
       title: "If it makes contact: fight back – then get out",
       text: "According to the Florida Museum, 'playing dead' does not work. They suggest putting an object (camera, fin, pole) between you and the shark and aiming for the tip of the snout, or the eyes and gill openings. No defence is guaranteed and its effectiveness is not backed by studies – the goal is to buy a moment and leave the water as fast as possible.",
     },
@@ -173,6 +184,18 @@ export const encounterEn: StepContent = {
   ],
   faqTitle: "FAQ",
   faq: [
+    {
+      q: "What should I do if I see a hammerhead shark?",
+      a: "Stay calm, hold your position, keep watching it and don't chase it. The Florida Museum lists 17 unprovoked attacks for all hammerhead species combined, none fatal, but advises respect and caution around the great hammerhead.",
+    },
+    {
+      q: "What should I do if a shark bumps me?",
+      a: "Treat it as a warning. The Florida Museum describes 'bump-and-bite' attacks as starting with the shark circling and bumping the person. Face the shark, stay with your buddy and leave the water smoothly. If it attacks, fight back and aim for the snout, eyes or gills.",
+    },
+    {
+      q: "What should I do if I see a shark while snorkelling?",
+      a: "Stop splashing, stay calm and keep the shark in sight. Then swim smoothly back to the boat or shore with your buddy. If the shark keeps coming closer, the Florida Museum's advice is simple: leave the water.",
+    },
     {
       q: "Should I swim away from a shark fast?",
       a: "Not in a panic. Sources agree on a smooth exit with minimal splashing and noise, watching the shark and keeping your buddy close. Frantic thrashing doesn't help.",

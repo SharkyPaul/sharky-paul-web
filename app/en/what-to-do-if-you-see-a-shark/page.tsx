@@ -5,9 +5,9 @@ import { encounterEn } from "../../content/encounter";
 const URL = "https://www.sharkypaul.com/en/what-to-do-if-you-see-a-shark";
 
 export const metadata: Metadata = {
-  title: "What to Do If You See a Shark: 7 Steps",
+  title: "What to Do If You See a Shark: Snorkelling, Diving, Hammerheads",
   description:
-    "Met a shark while diving or snorkelling? Stay calm, keep watching it and leave the water smoothly.",
+    "Saw a shark while snorkelling or diving? What to do step by step, what it means if a shark circles or bumps you, and how to behave around hammerheads. Based on Florida Museum and SharkSmart advice.",
   alternates: {
     canonical: "/en/what-to-do-if-you-see-a-shark",
     languages: { en: "/en/what-to-do-if-you-see-a-shark", cs: "/co-delat-kdyz-potkas-zraloka", "x-default": "/en/what-to-do-if-you-see-a-shark" },
