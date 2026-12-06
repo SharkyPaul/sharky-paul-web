@@ -127,7 +127,7 @@ export const NAV: Record<Lang, NavText> = {
     ],
     menu: "Menu",
     close: "Close",
-    langHref: "/",
+    langHref: "/?lang=cs",
     langLabel: "CZ",
     langName: "Česká verze",
     skip: "Skip to content",
