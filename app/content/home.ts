@@ -164,9 +164,15 @@ const csRaw: HomeContent = {
     shareText: "Příručka zdarma: Jak se chovat bezpečně v přítomnosti žraloků 🦈",
     reads: [
       {
+        href: "/snorchlovani-rude-more",
+        title: "Šnorchlování v Rudém moři bezpečně",
+        text: "Největší riziko šnorchlařů nejsou žraloci, ale utonutí. 9 pravidel podle DAN a NOAA. Novinka.",
+        go: "Číst článek",
+      },
+      {
         href: "/proc-ocean-potrebuje-zraloky",
         title: "Proč oceán potřebuje žraloky",
-        text: "Od roku 1970 ubylo 71 % oceánských žraloků a rejnoků. Co to znamená pro útes, na kterém šnorchluješ. Novinka.",
+        text: "Od roku 1970 ubylo 71 % oceánských žraloků a rejnoků. Co to znamená pro útes, na kterém šnorchluješ.",
         go: "Číst článek",
       },
       {
@@ -414,9 +420,15 @@ export const en: HomeContent = {
     shareText: "Free shark safety guide 🦈",
     reads: [
       {
+        href: "/en/red-sea-snorkeling-safety",
+        title: "Safe snorkeling in the Red Sea",
+        text: "The biggest risk for snorkelers isn't sharks – it's drowning. 9 rules based on DAN and NOAA. New.",
+        go: "Read the article",
+      },
+      {
         href: "/en/why-the-ocean-needs-sharks",
         title: "Why the ocean needs sharks",
-        text: "Oceanic sharks and rays have declined by 71% since 1970. What it means for the reef you snorkel on. New.",
+        text: "Oceanic sharks and rays have declined by 71% since 1970. What it means for the reef you snorkel on.",
         go: "Read the article",
       },
       {

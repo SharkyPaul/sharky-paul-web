@@ -78,6 +78,7 @@ export const egyptChecklistCs: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Přečti si taky",
   related: [
+    { label: "Šnorchlování v Rudém moři bezpečně: 9 pravidel", url: "/snorchlovani-rude-more" },
     { label: "Žraloci v Egyptě: jak velké je riziko", url: "/zraloci-v-egypte" },
     { label: "Nebezpečná mořská zvířata v Egyptě", url: "/nebezpecna-morska-zvirata-egypt" },
     { label: "Co dělat, když potkáš žraloka", url: "/co-delat-kdyz-potkas-zraloka" },

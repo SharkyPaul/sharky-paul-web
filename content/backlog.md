@@ -10,7 +10,7 @@
 - [x] Grónský žralok: nejdéle žijící obratlovec / Greenland shark: the longest-living vertebrate — /gronsky-zralok, /en/greenland-shark
 - [x] Nebezpečná zvířata u pláží v Egyptě: na co šlapeš / Dangerous marine animals on Egypt's beaches: what you step on — /nebezpecna-morska-zvirata-egypt, /en/dangerous-marine-animals-egypt
 - [x] Jak žralok vnímá svět: 6 smyslů / How sharks sense the world: 6 senses — /jak-zralok-vnima-svet, /en/how-sharks-sense-the-world
-- [ ] Šnorchlování v Rudém moři bezpečně / Safe snorkelling in the Red Sea
+- [x] Šnorchlování v Rudém moři bezpečně / Safe snorkelling in the Red Sea — /snorchlovani-rude-more, /en/red-sea-snorkeling-safety (7. 12.)
 - [ ] Žraloci v Rudém moři: které druhy můžeš potkat / Sharks of the Red Sea: species you may meet
 - [x] Proč oceán potřebuje žraloky / Why the ocean needs sharks — /proc-ocean-potrebuje-zraloky, /en/why-the-ocean-needs-sharks (1. 12.)
 - [x] Odpuzovače žraloků: co funguje a co ne — /odpuzovace-zraloku (CZ 28. 11.), /en/shark-repellents (EN 29. 11.) / Shark repellents: what works and what doesn't

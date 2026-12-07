@@ -88,6 +88,7 @@ export const NAV: Record<Lang, NavText> = {
         { href: "/prirucka", label: "Příručka Prevence zdarma" },
         { href: "/zraloci-v-egypte", label: "Žraloci v Egyptě" },
         { href: "/nebezpecna-morska-zvirata-egypt", label: "Na co v Egyptě šlapeš" },
+        { href: "/snorchlovani-rude-more", label: "Šnorchlování v Rudém moři bezpečně" },
         { href: "/co-delat-kdyz-potkas-zraloka", label: "Co dělat, když potkáš žraloka" },
         { href: "/myty-o-zralocich", label: "9 mýtů o žralocích" },
         { href: "/odpuzovace-zraloku", label: "Odpuzovače žraloků: co funguje" },
@@ -149,6 +150,7 @@ export const NAV: Record<Lang, NavText> = {
       exploreTitle: "Ocean",
       explore: [
         { href: "/en/dangerous-marine-animals-egypt", label: "Dangerous animals in Egypt" },
+        { href: "/en/red-sea-snorkeling-safety", label: "Safe snorkeling in the Red Sea" },
         { href: "/en/what-to-do-if-you-see-a-shark", label: "What to do if you see a shark" },
         { href: "/en/shark-myths", label: "Shark myths" },
         { href: "/en/shark-repellents", label: "Shark repellents: what works" },
