@@ -69,7 +69,7 @@ const c: MediaKitContent = {
   termsTitle: "Terms",
   terms: [
     "Barter – hotels: complimentary all-inclusive stay for two, minimum 7 nights. I cover my own travel.",
-    "Barter – travel agencies: complete package for two including flights, minimum 7 nights.",
+    "Barter – travel agencies: all-inclusive stay for two at a hotel from your portfolio, minimum 7 nights. I cover my own flights. Travel can be part of a long-term partnership.",
     "Paid collaboration (campaigns, ads, commissioned video): price on request, by mutual agreement.",
     "UGC licence: unlimited organic use on your channels and website; paid ads for 6 months.",
     "Exclusivity: possible as part of a long-term partnership, by mutual agreement.",

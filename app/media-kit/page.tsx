@@ -69,7 +69,7 @@ const c: MediaKitContent = {
   termsTitle: "Podmínky",
   terms: [
     "Barter – hotely: pobyt all inclusive pro 2 osoby zdarma, minimálně 7 nocí. Dopravu si hradím sám.",
-    "Barter – cestovní kanceláře: kompletní zájezd pro 2 osoby včetně dopravy, minimálně 7 nocí.",
+    "Barter – cestovní kanceláře: pobyt all inclusive pro 2 osoby v hotelu z vaší nabídky, minimálně 7 nocí. Letenky si hradím sám. Doprava může být součástí dlouhodobé spolupráce.",
     "Placená spolupráce (kampaň, reklama, video na zakázku): cena na dotaz, po oboustranné dohodě.",
     "Licence UGC: neomezeně na vašich sítích a webu, v placené reklamě 6 měsíců.",
     "Exkluzivita: možná při dlouhodobé spolupráci, po vzájemné dohodě.",
