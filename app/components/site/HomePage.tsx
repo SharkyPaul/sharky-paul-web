@@ -280,6 +280,9 @@ export default function HomePage({ c }: { c: HomeContent }) {
                 <a href={`https://open.spotify.com/artist/${SPOTIFY_ARTIST}`} target="_blank" rel="noopener noreferrer" className="btn">
                   {c.music.spotifyCta}
                 </a>
+                <a href={c.music.trackHref} target="_blank" rel="noopener noreferrer" className="btn">
+                  {c.music.trackCta}
+                </a>
                 <a href={c.partners.bookingHref} className="link">
                   {c.music.bookingCta}
                 </a>

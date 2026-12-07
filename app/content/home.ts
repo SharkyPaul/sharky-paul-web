@@ -57,6 +57,8 @@ export type HomeContent = {
     lineupLabel: string;
     lineup: string;
     spotifyCta: string;
+    trackCta: string;
+    trackHref: string;
     bookingCta: string;
     imgAlt: string;
     imgAlt2: string;
@@ -285,6 +287,8 @@ const csRaw: HomeContent = {
     lineupLabel: "Hrál jsem v line-upech s",
     lineup: "Nicky Romero, W&W, Nari & Milani a Get Far",
     spotifyCta: "Poslechnout na Spotify",
+    trackCta: "Nuru ya Usiku na všech platformách",
+    trackHref: "https://distrokid.com/hyperfollow/sharkypaul/nuru-ya-usiku",
     bookingCta: "Objednat DJ set",
     imgAlt: "Sharky Paul – portrét na modrém podmořském pozadí",
     imgAlt2: "Sharky Paul za DJ pultem",
@@ -513,6 +517,8 @@ export const en: HomeContent = {
     lineupLabel: "Played alongside",
     lineup: "Nicky Romero, W&W, Nari & Milani and Get Far",
     spotifyCta: "Listen on Spotify",
+    trackCta: "Nuru ya Usiku on all platforms",
+    trackHref: "https://distrokid.com/hyperfollow/sharkypaul/nuru-ya-usiku",
     bookingCta: "Book a DJ set",
     imgAlt: "Sharky Paul – portrait against a blue underwater background",
     imgAlt2: "Sharky Paul at the DJ decks",
