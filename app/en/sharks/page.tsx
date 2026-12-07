@@ -3,7 +3,7 @@ import ArticleHub from "../../components/ArticleHub";
 import { hubEn } from "../../content/hub";
 
 export const metadata: Metadata = {
-  title: "Sharks & Ocean: all articles",
+  title: "Sharks & Ocean: all articles | Sharky Paul",
   description:
     "What to do if you see a shark, dangerous marine animals in Egypt, safe snorkelling, shark myths and true stories from the sea. Sourced articles by Sharky Paul.",
   alternates: { canonical: "/en/sharks", languages: { en: "/en/sharks", cs: "/zraloci", "x-default": "/en/sharks" } },
