@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Greenland Shark: The Longest-Living Vertebrate on Earth",
     description: "A shark that may be older than the USA. Aged 392 ± 120 years, growing under 1 cm a year, with eyes built to last centuries.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-greenland-shark.jpg", width: 1200, height: 630 }],
   },
 };
 

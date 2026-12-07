@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Megalodon: When It Lived, How Big It Was and Why It Died Out",
     description: "The largest shark that ever lived: facts, myths and whether it really hides in the Mariana Trench.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-megalodon-shark.jpg", width: 1200, height: 630 }],
   },
 };
 

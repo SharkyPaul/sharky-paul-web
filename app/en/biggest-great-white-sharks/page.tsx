@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "The Biggest Great White Sharks Ever Recorded: Deep Blue and the Real Records",
     description: "How big do great whites really get? The records that hold up, Deep Blue and the exaggerated legends.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-biggest-great-white-sharks.jpg", width: 1200, height: 630 }],
   },
 };
 

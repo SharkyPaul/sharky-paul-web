@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Sharks & Ocean – articles by Sharky Paul",
     description: "Stay safe by the sea, sharks without myths and true stories from the sea.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-sharks.jpg", width: 1200, height: 630 }],
   },
 };
 

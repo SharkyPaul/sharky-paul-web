@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Proč oceán potřebuje žraloky",
     description: "Bez žraloků by moře bylo bezpečnější? Spíš naopak. Útesy, mořská tráva a čísla o úbytku žraloků.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/proc-ocean-potrebuje-zraloky.jpg", width: 1200, height: 630 }],
   },
 };
 

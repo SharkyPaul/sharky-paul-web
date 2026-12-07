@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Piráti z Karibiku doopravdy: Černovous, Bonny a Read, Morgan a Tortuga",
     description: "Skutečný příběh Černovousa, dvou pirátek, Morgana, potopeného Port Royalu a ostrova Tortuga.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/pirati-z-karibiku.jpg", width: 1200, height: 630 }],
   },
 };
 

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "How Sharks Sense the World: 6 Senses",
     description: "Hearing, smell, lateral line, vision, electroreception, taste and touch. No myths, only documented facts.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-how-sharks-sense-the-world.jpg", width: 1200, height: 630 }],
   },
 };
 

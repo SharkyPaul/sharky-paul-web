@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Žralok megalodon: kdy žil, jak velký byl a proč vyhynul",
     description: "Největší žralok všech dob: fakta, mýty a odpověď, jestli žije v Mariánském příkopu.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/zralok-megalodon.jpg", width: 1200, height: 630 }],
   },
 };
 

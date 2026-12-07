@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Žraloci a oceán – články Sharky Paul",
     description: "Bezpečně u moře, žraloci bez mýtů a skutečné příběhy z moře.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/zraloci.jpg", width: 1200, height: 630 }],
   },
 };
 

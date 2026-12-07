@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "9 mýtů o žralocích, kterým lidé věří",
     description: "Kapka krve na kilometry, oční kontakt, úder do žaber… Co je pravda podle odborných zdrojů?",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/myty-o-zralocich.jpg", width: 1200, height: 630 }],
   },
 };
 

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Žraloci v Egyptě: jak velké je riziko a jak se chovat",
     description: "Hurghada, Marsa Alam: co se opravdu stalo, jak velké je riziko a jak se u moře chovat.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/zraloci-v-egypte.jpg", width: 1200, height: 630 }],
   },
 };
 

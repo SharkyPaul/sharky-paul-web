@@ -41,9 +41,8 @@ export default function BookingPage({ c }: { c: BookingContent }) {
     ...(c.email ? { email: `mailto:${c.email}` } : {}),
   };
 
-  const inquiryHref = c.email
-    ? `mailto:${c.email}?subject=${encodeURIComponent(c.inquirySubject)}&body=${encodeURIComponent(c.inquiryBody)}`
-    : null;
+  // Přes měřicí mezikrok (/poptavka, /en/inquiry), který otevře předvyplněný e-mail.
+  const inquiryHref = c.email ? (c.lang === "cs" ? "/poptavka" : "/en/inquiry") : null;
 
   return (
     <div lang={c.lang}>

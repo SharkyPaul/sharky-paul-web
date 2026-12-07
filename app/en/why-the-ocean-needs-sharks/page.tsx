@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Why the ocean needs sharks",
     description: "Would the sea be safer without sharks? Quite the opposite. Reefs, seagrass and the numbers behind the shark decline.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-why-the-ocean-needs-sharks.jpg", width: 1200, height: 630 }],
   },
 };
 

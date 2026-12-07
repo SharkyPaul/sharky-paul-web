@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Největší bílí žraloci světa: Deep Blue a skutečné rekordy",
     description: "Kolik měří největší žralok bílý? Rekordy, které obstojí, Deep Blue a přehnané legendy.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/nejvetsi-bili-zraloci.jpg", width: 1200, height: 630 }],
   },
 };
 

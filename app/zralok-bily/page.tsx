@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Žralok bílý: velikost, potrava, věk a ohrožení",
     description: "Ověřená fakta o žralokovi bílém: velikost, potrava, věk, mláďata a počty.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/zralok-bily.jpg", width: 1200, height: 630 }],
   },
 };
 

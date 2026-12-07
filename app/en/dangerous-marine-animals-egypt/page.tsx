@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "What You Step On in Egypt: 7 Dangerous Beach Animals",
     description: "Worried about sharks? Stonefish, sea urchins and fire coral are far more common. How to avoid them and first aid.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-dangerous-marine-animals-egypt.jpg", width: 1200, height: 630 }],
   },
 };
 

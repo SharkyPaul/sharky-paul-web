@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Aplikace Sharky Paul – oceán v kapse",
     description: "Co dělat, když potkáš žraloka, kontrolní seznam a příručka Prevence. Funguje i offline.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/aplikace.jpg", width: 1200, height: 630 }],
   },
 };
 

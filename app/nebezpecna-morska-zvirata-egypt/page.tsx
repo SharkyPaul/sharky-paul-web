@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Na co v Egyptě šlapeš: 7 nebezpečných zvířat u pláže",
     description: "Bojíš se žraloků? Řeš spíš odrance, ježovky a ohnivý korál. Jak se jim vyhnout a první pomoc.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/nebezpecna-morska-zvirata-egypt.jpg", width: 1200, height: 630 }],
   },
 };
 

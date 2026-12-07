@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Co dělat, když potkáš žraloka – krok za krokem",
     description: "Klid, odstup, parťák a plynulý návrat. Co doporučují odborné zdroje, když se ve vodě objeví žralok.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/co-delat-kdyz-potkas-zraloka.jpg", width: 1200, height: 630 }],
   },
 };
 

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "9 Shark Myths People Still Believe",
     description: "A drop of blood miles away, eye contact, punching the gills… What does the evidence say?",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-shark-myths.jpg", width: 1200, height: 630 }],
   },
 };
 

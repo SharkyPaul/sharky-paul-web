@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Safe Snorkeling in the Red Sea: 9 Rules That Get You Home",
     description: "The biggest risk for snorkelers isn't sharks – it's drowning. Currents, fatigue, boats and what to do about them.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-red-sea-snorkeling-safety.jpg", width: 1200, height: 630 }],
   },
 };
 

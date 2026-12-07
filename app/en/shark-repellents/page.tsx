@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Shark Repellents: What Works and What Doesn't",
     description: "5 deterrents tested on white sharks: the electric Freedom+ Surf helped, magnets and wax did not.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-shark-repellents.jpg", width: 1200, height: 630 }],
   },
 };
 

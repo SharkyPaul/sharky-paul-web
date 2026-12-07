@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Jak žralok vnímá svět: 6 smyslů",
     description: "Sluch, čich, postranní čára, zrak, elektrorecepce, chuť a hmat. Bez mýtů, jen doložená fakta.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/jak-zralok-vnima-svet.jpg", width: 1200, height: 630 }],
   },
 };
 

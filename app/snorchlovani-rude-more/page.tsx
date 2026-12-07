@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Šnorchlování v Rudém moři: 9 pravidel, která tě vrátí domů",
     description: "Největší riziko šnorchlařů nejsou žraloci, ale utonutí. Proud, únava, lodě – a co s tím.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/snorchlovani-rude-more.jpg", width: 1200, height: 630 }],
   },
 };
 

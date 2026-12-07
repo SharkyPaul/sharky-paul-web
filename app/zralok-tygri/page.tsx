@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Žralok tygří: velikost, potrava, věk a jestli je nebezpečný",
     description: "Velikost, potrava, věk a ohrožení žraloka tygřího. Fakta z National Geographic a Ocean Conservancy.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/zralok-tygri.jpg", width: 1200, height: 630 }],
   },
 };
 

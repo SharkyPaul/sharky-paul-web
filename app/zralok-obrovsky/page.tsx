@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Žralok obrovský: druhý největší žralok, který žere jen plankton",
     description: "Velikost, potrava, věk a ohrožení žraloka obrovského. Fakta z Marine Conservation Society a National Geographic.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/zralok-obrovsky.jpg", width: 1200, height: 630 }],
   },
 };
 

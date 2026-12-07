@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Sharky Paul app – the ocean in your pocket",
     description: "What to do if you meet a shark, a checklist and a safety guide. Works offline.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-app.jpg", width: 1200, height: 630 }],
   },
 };
 

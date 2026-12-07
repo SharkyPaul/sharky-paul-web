@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Odpuzovače žraloků: co funguje a co ne",
     description: "Test 5 odpuzovačů na žralocích bílých: elektrický Freedom+ Surf pomohl, magnety a vosk ne.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/odpuzovace-zraloku.jpg", width: 1200, height: 630 }],
   },
 };
 

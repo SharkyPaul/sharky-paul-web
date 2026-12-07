@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Šnorchlování v Egyptě: checklist zdarma",
     description: "Co si zabalit na šnorchlování v Rudém moři a jak se nezranit.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/egypt.jpg", width: 1200, height: 630 }],
   },
 };
 

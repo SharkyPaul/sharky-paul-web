@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     title: "Žralok grónský: nejdéle žijící obratlovec na Zemi",
     description: "Žralok, který mohl být starší než USA. Věk 392 ± 120 let, růst pod 1 cm ročně a oči, které vydrží staletí.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/gronsky-zralok.jpg", width: 1200, height: 630 }],
   },
 };
 

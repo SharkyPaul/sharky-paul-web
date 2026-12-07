@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "What to Do If You See a Shark – Step by Step",
     description: "Calm, distance, your buddy and a smooth exit. What expert sources recommend when a shark shows up.",
-    images: [{ url: "/images/og-sharkypaul.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/images/og/en-what-to-do-if-you-see-a-shark.jpg", width: 1200, height: 630 }],
   },
 };
 
