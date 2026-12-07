@@ -55,12 +55,12 @@ export const NAV: Record<Lang, NavText> = {
   cs: {
     home: "/",
     links: [
-      { href: "/kniha", label: "E-book" },
-      { href: "/#prirucka", label: "Žraloci" },
+      { href: "/#mission", label: "O mně" },
+      { href: "/zraloci", label: "Žraloci a oceán" },
       { href: "/#expedice", label: "Expedice" },
+      { href: "/kniha", label: "E-book" },
       { href: "/#music", label: "Hudba" },
-      { href: "/#partneri", label: "Spolupráce" },
-      { href: "/aplikace", label: "Aplikace" },
+      { href: "/booking", label: "Booking" },
     ],
     menu: "Menu",
     close: "Zavřít",
@@ -85,6 +85,7 @@ export const NAV: Record<Lang, NavText> = {
       tag: "Respect the Locals – na souši i v moři.",
       exploreTitle: "Oceán",
       explore: [
+        { href: "/zraloci", label: "Všechny články" },
         { href: "/prirucka", label: "Příručka Prevence zdarma" },
         { href: "/zraloci-v-egypte", label: "Žraloci v Egyptě" },
         { href: "/nebezpecna-morska-zvirata-egypt", label: "Na co v Egyptě šlapeš" },
@@ -119,12 +120,12 @@ export const NAV: Record<Lang, NavText> = {
   en: {
     home: "/en",
     links: [
-      { href: "/en#prirucka", label: "Sharks" },
+      { href: "/en#mission", label: "About" },
+      { href: "/en/sharks", label: "Sharks & Ocean" },
       { href: "/en#expedice", label: "Expeditions" },
-      { href: "/en#music", label: "Music" },
-      { href: "/en#partneri", label: "Work with me" },
       { href: "/en/book", label: "E-book" },
-      { href: "/en/app", label: "App" },
+      { href: "/en#music", label: "Music" },
+      { href: "/en/booking", label: "Booking" },
     ],
     menu: "Menu",
     close: "Close",
@@ -149,6 +150,7 @@ export const NAV: Record<Lang, NavText> = {
       tag: "Respect the Locals – on land and at sea.",
       exploreTitle: "Ocean",
       explore: [
+        { href: "/en/sharks", label: "All articles" },
         { href: "/en/dangerous-marine-animals-egypt", label: "Dangerous animals in Egypt" },
         { href: "/en/red-sea-snorkeling-safety", label: "Safe snorkeling in the Red Sea" },
         { href: "/en/what-to-do-if-you-see-a-shark", label: "What to do if you see a shark" },

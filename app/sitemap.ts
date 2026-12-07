@@ -30,6 +30,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/en/how-sharks-sense-the-world`, lastModified: d("2026-11-30"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/jak-zralok-vnima-svet`, en: `${SITE}/en/how-sharks-sense-the-world`, "x-default": `${SITE}/en/how-sharks-sense-the-world` } } },
     { url: `${SITE}/zralok-tygri`, lastModified: d("2026-11-17"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE}/pirati-z-karibiku`, lastModified: d("2026-11-08"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE}/zraloci`, lastModified: d("2026-12-07"), changeFrequency: "weekly", priority: 0.9, alternates: { languages: { cs: `${SITE}/zraloci`, en: `${SITE}/en/sharks`, "x-default": `${SITE}/en/sharks` } } },
+    { url: `${SITE}/en/sharks`, lastModified: d("2026-12-07"), changeFrequency: "weekly", priority: 0.9, alternates: { languages: { cs: `${SITE}/zraloci`, en: `${SITE}/en/sharks`, "x-default": `${SITE}/en/sharks` } } },
     { url: `${SITE}/zraloci-v-egypte`, lastModified: d("2026-12-07"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE}/egypt`, lastModified: d("2026-12-07"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE}/kniha`, lastModified: d("2026-12-04"), changeFrequency: "monthly", priority: 0.9, alternates: { languages: { cs: `${SITE}/kniha`, en: `${SITE}/en/book`, "x-default": `${SITE}/en/book` } } },
