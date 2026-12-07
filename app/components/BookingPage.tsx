@@ -1,7 +1,7 @@
 import SiteFooter from "./site/SiteFooter";
 import SiteHeader from "./site/SiteHeader";
 
-export type Offer = { title: string; text: string };
+export type Offer = { title: string; text: string; get?: string; forWho?: string; how?: string };
 export type BookingContent = {
   lang: "cs" | "en";
   url: string;
@@ -19,6 +19,10 @@ export type BookingContent = {
   contactText: string;
   email?: string;
   emailCta: string;
+  inquiryCta: string;
+  inquirySubject: string;
+  inquiryBody: string;
+  labels: { get: string; forWho: string; how: string };
   igCta: string;
   listenCta: string;
 };
@@ -37,6 +41,10 @@ export default function BookingPage({ c }: { c: BookingContent }) {
     ...(c.email ? { email: `mailto:${c.email}` } : {}),
   };
 
+  const inquiryHref = c.email
+    ? `mailto:${c.email}?subject=${encodeURIComponent(c.inquirySubject)}&body=${encodeURIComponent(c.inquiryBody)}`
+    : null;
+
   return (
     <div lang={c.lang}>
       <SiteHeader lang={c.lang} altHref={c.altUrl} />
@@ -45,6 +53,13 @@ export default function BookingPage({ c }: { c: BookingContent }) {
         <div className="eyebrow-sm">{c.eyebrow}</div>
         <h1>{c.title}</h1>
         <p className="article-lead">{c.lead}</p>
+        {inquiryHref && (
+          <div className="hero-cta article-topcta">
+            <a href={inquiryHref} className="btn solid">
+              {c.inquiryCta}
+            </a>
+          </div>
+        )}
 
         <ol className="myth-list">
           {c.offers.map((o, i) => (
@@ -53,6 +68,28 @@ export default function BookingPage({ c }: { c: BookingContent }) {
               <div>
                 <h2 className="myth-q">{o.title}</h2>
                 <p className="myth-a">{o.text}</p>
+                {(o.get || o.forWho || o.how) && (
+                  <dl className="offer-facts">
+                    {o.get && (
+                      <>
+                        <dt>{c.labels.get}</dt>
+                        <dd>{o.get}</dd>
+                      </>
+                    )}
+                    {o.forWho && (
+                      <>
+                        <dt>{c.labels.forWho}</dt>
+                        <dd>{o.forWho}</dd>
+                      </>
+                    )}
+                    {o.how && (
+                      <>
+                        <dt>{c.labels.how}</dt>
+                        <dd>{o.how}</dd>
+                      </>
+                    )}
+                  </dl>
+                )}
               </div>
             </li>
           ))}
@@ -72,8 +109,8 @@ export default function BookingPage({ c }: { c: BookingContent }) {
           <p>{c.contactText}</p>
           <div className="hero-cta">
             {c.email && (
-              <a href={`mailto:${c.email}?subject=Booking%20Sharky%20Paul`} className="btn solid">
-                {c.emailCta}
+              <a href={inquiryHref ?? `mailto:${c.email}`} className="btn solid">
+                {c.inquiryCta}
               </a>
             )}
             <a href={IG} target="_blank" rel="noopener noreferrer" className={c.email ? "btn" : "btn solid"}>

@@ -40,6 +40,7 @@ export type StepContent = {
   sourcesTitle: string;
   sources: { name: string; url: string }[];
   disclaimer: string;
+  topCta?: { label: string; url: string; note?: string };
   datePublished: string;
   dateModified?: string;
 };
@@ -109,6 +110,14 @@ export default function StepArticle({ c }: { c: StepContent }) {
         <h1>{c.title}</h1>
         <p className="article-lead">{c.lead}</p>
         {c.heroImage && <Figure img={c.heroImage} />}
+        {c.topCta && (
+          <div className="hero-cta article-topcta">
+            <a href={c.topCta.url} className="btn solid">
+              {c.topCta.label}
+            </a>
+            {c.topCta.note && <span className="article-topcta-note">{c.topCta.note}</span>}
+          </div>
+        )}
         <ShareButtons url={c.url} text={c.shareText} lang={c.lang} />
 
         <ol className="myth-list">

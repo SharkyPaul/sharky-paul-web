@@ -13,7 +13,7 @@ export const knihaCs: StepContent = {
   altLabel: "English",
   homeUrl: "/",
   homeLabel: "Domů",
-  eyebrow: "Sharky Paul · E-book · 70 stran",
+  eyebrow: "Sharky Paul · E-book · 70 stran · 149 Kč",
   title: "Dovolená u moře bez průšvihu",
   lead: "Víš, co dělat, když tě v Egyptě bodne odranec? Nebo když tě proud táhne od břehu? Do e-booku jsem dal všechno, co jsem se o moři naučil od roku 2010, od Brače po longimany v Rudém moři. Bez strašení, s ověřenými fakty a mými fotkami z vody.",
   heroImage: {
@@ -22,34 +22,42 @@ export const knihaCs: StepContent = {
     width: 800,
     height: 1280,
   },
+  topCta: { label: "Koupit e-book za 149 Kč", url: "/kup", note: "PDF ke stažení hned po zaplacení · 10 Kč z každého kusu na ochranu žraloků" },
   steps: [
     {
       title: "První pomoc u moře",
       text: "Silné krvácení a škrtidlo, bodnutí odrancem a perutýnem, homolice, chobotnice kroužkovaná, mořský had, medúzy, anafylaxe, tonutí a resuscitace. Krok za krokem, podle aktuálních doporučení.",
+      image: { src: "/images/ebook/ukazka/cs-44.webp", alt: "Ukázka stránky e-booku: bodnutí jedovatou rybou a homolice", width: 900, height: 1273, credit: "Ukázka skutečné stránky z e-booku" },
     },
     {
       title: "Žraloci bez hysterie",
       text: "Kteří žraloci žijí tam, kam jezdíš, jak se chovat, když nějakého potkáš, a proč je riziko mnohem menší, než si myslíš.",
+      image: { src: "/images/ebook/ukazka/cs-24.webp", alt: "Ukázka stránky e-booku: žralok dlouhoploutvý a kladivoun", width: 900, height: 1273, credit: "Ukázka skutečné stránky z e-booku" },
     },
     {
       title: "Predátoři, které nikdo nečeká",
       text: "Malí a nenápadní tvorové, kteří jsou pro turistu často větší hrozba než žralok. Jak je poznat a jak se jim vyhnout.",
+      image: { src: "/images/ebook/ukazka/cs-28.webp", alt: "Ukázka stránky e-booku: odranec pravý", width: 900, height: 1273, credit: "Ukázka skutečné stránky z e-booku" },
     },
     {
       title: "Bezpečné šnorchlování",
       text: "Vybavení, které opravdu potřebuješ, tlak a dýchání, proudy, panika, křeče a nouzové signály.",
+      image: { src: "/images/ebook/ukazka/cs-6.webp", alt: "Ukázka stránky e-booku: kapitola Proč šnorchlovat", width: 900, height: 1273, credit: "Ukázka skutečné stránky z e-booku" },
     },
     {
       title: "Top destinace očima Sharky Paula",
       text: "Rudé moře, Maledivy, Azory, Jadran a Filipíny: kde šnorchlovat, co tam žije a na co se připravit.",
+      image: { src: "/images/ebook/ukazka/cs-30.webp", alt: "Ukázka stránky e-booku: Top destinace očima Sharky Paula", width: 900, height: 1273, credit: "Ukázka skutečné stránky z e-booku" },
     },
     {
       title: "Respect the Locals",
       text: "Deset pravidel, jak se chovat na útesu, aby tam za deset let bylo co vidět i pro tvoje děti.",
+      image: { src: "/images/ebook/ukazka/cs-34.webp", alt: "Ukázka stránky e-booku: Pravidla útesu", width: 900, height: 1273, credit: "Ukázka skutečné stránky z e-booku" },
     },
     {
       title: "Bonus: mořské legendy a legendy potápění",
       text: "Kraken, megalodon, Bermudský trojúhelník a lidé, kteří nás dostali pod hladinu, od Halleyho zvonu po Jamese Camerona.",
+      image: { src: "/images/ebook/ukazka/cs-59.webp", alt: "Ukázka stránky e-booku: Legendy potápění", width: 900, height: 1273, credit: "Ukázka skutečné stránky z e-booku" },
     },
   ],
   signsTitle: "Pro koho je",
@@ -73,7 +81,7 @@ export const knihaCs: StepContent = {
   ],
   guideTitle: "Chci e-book",
   guideText: "PDF, 70 stran, ke stažení hned po zaplacení. 10 Kč z každého kusu jde na ochranu žraloků.",
-  guideCta: "Koupit e-book",
+  guideCta: "Koupit e-book za 149 Kč",
   guideUrl: "/kup",
   relatedTitle: "Zdarma",
   related: [

@@ -657,3 +657,23 @@ h1,h2,h3,h4,.sec-title,.hero-title{font-weight:600;letter-spacing:.015em;}
 .article-figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:10px;background:rgba(127,127,127,.08)}
 .article-figure figcaption{margin-top:6px;font-size:12px;opacity:.7}
 .article-figure figcaption a{color:inherit;text-decoration:underline}
+
+/* Ukázky skutečných stran e-booku: menší, jako list papíru */
+.article-figure img[src*="/ebook/ukazka/"] {
+  max-width: min(100%, 380px);
+  margin-inline: auto;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+}
+.article-figure:has(img[src*="/ebook/ukazka/"]) figcaption {
+  text-align: center;
+}
+.article-topcta { margin: 1.2rem 0 1.6rem; align-items: center; flex-wrap: wrap; gap: .8rem 1.2rem; }
+.article-topcta-note { font-size: .9rem; opacity: .8; }
+.hero-claim{max-width:30em;margin:-10px 0 14px;font-size:clamp(18px,1.5vw,22px);font-weight:600;line-height:1.35;color:#fff;letter-spacing:.01em;}
+.stats-note{margin:14px auto 0;text-align:center;font-size:12.5px;opacity:.6;}
+.offer-facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:12px 0 0;font-size:15px;}
+.offer-facts dt{font-weight:700;color:var(--sand,#e8d3a8);}
+.offer-facts dd{margin:0;opacity:.9;}
+@media (max-width:560px){.offer-facts{grid-template-columns:1fr;gap:2px;}.offer-facts dd{margin-bottom:8px;}}

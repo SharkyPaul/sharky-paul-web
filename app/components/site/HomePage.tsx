@@ -32,6 +32,7 @@ export default function HomePage({ c }: { c: HomeContent }) {
               <span className="l2">the Locals</span>
             </h1>
             <SignatureLive className="hero-sig" label={isCs ? "Podpis Sharky Paul" : "Sharky Paul signature"} />
+            <p className="hero-claim">{c.hero.claim}</p>
             <p className="hero-lead">{c.hero.lead}</p>
             <div className="hero-actions">
               <a href={c.hero.ctaGuideHref} className="btn solid">
@@ -109,6 +110,7 @@ export default function HomePage({ c }: { c: HomeContent }) {
               </li>
             ))}
           </ul>
+          <p className="stats-note">{c.stats.note}</p>
         </section>
 
         {/* příběh */}

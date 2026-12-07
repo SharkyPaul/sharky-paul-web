@@ -5,6 +5,7 @@ export type HomeContent = {
   lang: Lang;
   hero: {
     srTitle: string;
+    claim: string;
     lead: string;
     ctaGuide: string;
     ctaGuideHref: string;
@@ -14,7 +15,7 @@ export type HomeContent = {
   };
   kickers: { story: string; sharks: string; exp: string; music: string; partners: string; coll: string };
   paths: { title: string; go: string; items: { kicker: string; title: string; href: string; img: string; w: number; h: number; pos: string; alt: string }[] };
-  stats: { title: string; items: { n: string; t: string }[] };
+  stats: { title: string; items: { n: string; t: string }[]; note: string };
   story: {
     title: string;
     lede: string;
@@ -88,6 +89,7 @@ const csRaw: HomeContent = {
   lang: "cs",
   hero: {
     srTitle: "Sharky Paul – potápění, žraloci a oceán. ",
+    claim: "Oceán bez mýtů. Žraloci bez strachu. Respekt k životu pod hladinou.",
     lead: "Jsem Pavel – potápěč, popularizátor žraloků a DJ. Ukazuju oceán takový, jaký opravdu je: bez mýtů, bez strachu a s respektem k těm, kdo v něm žijí.",
     ctaGuide: "Stáhnout příručku zdarma",
     ctaGuideHref: "/prirucka",
@@ -109,11 +111,12 @@ const csRaw: HomeContent = {
   stats: {
     title: "Sharky Paul v číslech",
     items: [
-      { n: "3,6 mil.", t: "zhlédnutí na TikToku" },
-      { n: "476 tis.", t: "zhlédnutí nejlepšího videa" },
-      { n: "96 %", t: "publika z Česka a Slovenska" },
+      { n: "3,6 mil.", t: "zhlédnutí na TikToku celkem" },
+      { n: "476 tis.", t: "zhlédnutí nejlepšího videa na TikToku" },
+      { n: "96 %", t: "diváků na TikToku z Česka a Slovenska (12 měsíců)" },
       { n: "2010", t: "první ponor" },
     ],
+    note: "Zdroj: TikTok Analytics, stav k 29. 10. 2026.",
   },
   story: {
     title: "Oceán není aquapark.",
@@ -344,6 +347,7 @@ export const en: HomeContent = {
   lang: "en",
   hero: {
     srTitle: "Sharky Paul – diving, sharks and the ocean. ",
+    claim: "The ocean without myths. Sharks without fear. Respect for life below the surface.",
     lead: "I’m Pavel – a diver, shark educator and DJ. I show the ocean as it really is: no myths, no fear, and respect for the ones who live there.",
     ctaGuide: "What to do if you see a shark",
     ctaGuideHref: "/en/what-to-do-if-you-see-a-shark",
@@ -365,11 +369,12 @@ export const en: HomeContent = {
   stats: {
     title: "Sharky Paul in numbers",
     items: [
-      { n: "3.6M", t: "views on TikTok" },
-      { n: "476K", t: "views on the best video" },
-      { n: "96%", t: "of the audience from Czechia and Slovakia" },
+      { n: "3.6M", t: "total views on TikTok" },
+      { n: "476K", t: "views on the best TikTok video" },
+      { n: "96%", t: "of TikTok viewers from Czechia and Slovakia (12 months)" },
       { n: "2010", t: "first dive" },
     ],
+    note: "Source: TikTok Analytics, as of 29 Oct 2026.",
   },
   story: {
     title: "The ocean is not a water park.",
