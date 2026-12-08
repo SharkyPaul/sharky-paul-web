@@ -252,21 +252,23 @@ export default function HomePage({ c }: { c: HomeContent }) {
               <p className="lineup">
                 {c.music.lineupLabel} <strong>{c.music.lineup}</strong>.
               </p>
-              <figure className="music-video reveal">
+              {c.music.videos.map((v) => (
+              <figure className="music-video reveal" key={v.id}>
                 <p className="kicker" style={{ marginBottom: 12 }}>
-                  {c.music.video.kicker}
+                  {v.kicker}
                 </p>
                 <div className="video-frame">
                   <iframe
-                    src={`https://www.youtube-nocookie.com/embed/${c.music.video.id}?rel=0&modestbranding=1`}
-                    title={c.music.video.title}
+                    src={`https://www.youtube-nocookie.com/embed/${v.id}?rel=0&modestbranding=1`}
+                    title={v.title}
                     loading="lazy"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
                   />
                 </div>
-                <figcaption className="music-video-caption">{c.music.video.title}</figcaption>
+                <figcaption className="music-video-caption">{v.title}</figcaption>
               </figure>
+              ))}
               <div className="spotify">
                 <iframe
                   src={`https://open.spotify.com/embed/artist/${SPOTIFY_ARTIST}?utm_source=generator&theme=0`}

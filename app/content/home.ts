@@ -62,7 +62,7 @@ export type HomeContent = {
     bookingCta: string;
     imgAlt: string;
     imgAlt2: string;
-    video: { kicker: string; title: string; id: string };
+    videos: { kicker: string; title: string; id: string }[];
   };
   coll: {
     title: string;
@@ -292,11 +292,10 @@ const csRaw: HomeContent = {
     bookingCta: "Objednat DJ set",
     imgAlt: "Sharky Paul – portrét na modrém podmořském pozadí",
     imgAlt2: "Sharky Paul za DJ pultem",
-    video: {
-      kicker: "Nový videoklip",
-      title: "Sharky Paul – I Am Africa (Official Video)",
-      id: "vUb39mll-BE",
-    },
+    videos: [
+      { kicker: "Nový videoklip", title: "Sharky Paul – I Am Africa (Official Video)", id: "vUb39mll-BE" },
+      { kicker: "Videoklip", title: "Sharky Paul – Nuru ya Usiku (Official Video)", id: "CpmlO8su3iA" },
+    ],
   },
   coll: {
     title: "Kolekce",
@@ -522,11 +521,10 @@ export const en: HomeContent = {
     bookingCta: "Book a DJ set",
     imgAlt: "Sharky Paul – portrait against a blue underwater background",
     imgAlt2: "Sharky Paul at the DJ decks",
-    video: {
-      kicker: "New music video",
-      title: "Sharky Paul – I Am Africa (Official Video)",
-      id: "vUb39mll-BE",
-    },
+    videos: [
+      { kicker: "New music video", title: "Sharky Paul – I Am Africa (Official Video)", id: "vUb39mll-BE" },
+      { kicker: "Music video", title: "Sharky Paul – Nuru ya Usiku (Official Video)", id: "CpmlO8su3iA" },
+    ],
   },
   coll: {
     title: "Collection",
