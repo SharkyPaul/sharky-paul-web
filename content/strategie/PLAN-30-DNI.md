@@ -35,7 +35,7 @@ cil_do: 2027-01-08
 | 1 | **AXA: pojištění na rok zdarma + affiliate** | Nabídka už je na stole. Pavel pojištění stejně potřebuje (nomád, potápění). | Claude: drafty, vyjednání podmínek. Pavel: schválit. | Ušetřené pojištění + odkaz s provizí. |
 | 2 | **Affiliate na zájezdy a výlety** (Invia a další, viz research) | Publikum plánuje dovolenou v Egyptě, videa „Letíš do Egypta?“ mají nejvíc sdílení. | Claude: najde programy, připraví odkazy a texty. Pavel: registrace (osobní údaje, výplata). | První provize v lednu (sezóna nákupu zájezdů). |
 | 3 | **E-book: vánoční kampaň do 24. 12.** | Hotový produkt, dárek pro toho, kdo letí k moři. | Claude: texty, videa, web. Pavel: 2–3 videa s tváří. | Prvních 10–30 prodejů. |
-| 4 | **Barter přes české CK (Blue Style první)** | Pavel tam byl jako host přes Blue Style. CK má hotely a české klienty pohromadě. | Claude: nabídka a follow-upy. Pavel: krátký hovor, až odpoví. | 1 schůzka nebo hovor. |
+| 4 | **Barter přes české CK (Fischer a Exim první, pak Čedok)** | Blue Style odmítl (8. 12.). Fischer má na webu adresu přímo pro marketingové nabídky. CK má hotely a české klienty pohromadě. | Claude: nabídka a follow-upy. Pavel: krátký hovor, až odpoví. | 1 schůzka nebo hovor. |
 | 5 | **Barter hotely 3. vlna + platformy pro tvůrce** | Studený e-mail sám nestačí. Přidat: platformy, kde hotely tvůrce samy hledají (research), a osobní DM na Instagramu manažerům. | Claude: cíle, texty, odeslání e-mailů. Pavel: odeslat DM ze svého účtu (texty hotové). | 1–2 odpovědi, s trochou štěstí pobyt na únor až březen. |
 
 Značky vybavení (Mares, Poseidon, SopraSub, DJI…) běží souběžně jako bonus, ne jako hlavní cesta (viz research-znacky.md).
@@ -47,7 +47,7 @@ Značky vybavení (Mares, Poseidon, SopraSub, DJI…) běží souběžně jako b
 ### Týden 1 (9.–15. 12.) – rozjezd
 - Claude: odpověď AXA připravit hned, jak Valerie odpoví (podmínky: produkt, území, potápění, 2 osoby, počet výstupů).
 - Claude: vlna 3 – 12 nových hotelů z ověřeného seznamu (vlna-3-cile.md), max. 10–15 e-mailů denně.
-- Claude: nabídka Blue Style (a další CK z research).
+- Claude: nabídka Fischer/Exim (marketing@fischer.cz) a Čedok (Blue Style odmítl).
 - Pavel: natočit 2 videa z kampaně „Dovolená v Egyptě bez průšvihu“ (texty v kampane.md), v prvních 3 s tvář.
 - Pavel: zaregistrovat se do 1–2 affiliate programů vybraných v research (registrace chce jeho údaje).
 

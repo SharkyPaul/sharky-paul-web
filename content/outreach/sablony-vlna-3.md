@@ -41,14 +41,14 @@ Shark educator & DJ · sharkypaul.com/kit · info@sharkypaul.com
 TikTok @sharkypaul.real · Instagram @sharky_paul_edu
 ```
 
-## B) Česká CK – Blue Style (CZ, vykání)
+## B) Česká CK – Fischer / Čedok (CZ, vykání; Blue Style odmítl 8. 12.)
 
 ```
-Předmět: Spolupráce – Sharky Paul a vaši klienti v Marsa Alamu
+Předmět: Spolupráce – Sharky Paul a vaši klienti u moře
 
 Dobrý den,
 
-s Blue Style jsem byl jako klient v hotelech Blend Elphistone a Shoni Bay v Marsa Alamu a právě odtud pochází většina mých podmořských záběrů.
+{1 věta o nich: např. „Váš Egypt a Kapverdy kupuje přesně to publikum, pro které natáčím.“}
 
 Jmenuji se Pavel Holeček a jako Sharky Paul natáčím videa o žralocích a bezpečné dovolené u moře. Mají na TikToku přes 3,6 milionu zhlédnutí a 96 % diváků jsou Češi a Slováci, kteří dovolenou u moře teprve plánují.
 
