@@ -105,7 +105,7 @@ Pavel Holeček – Sharky Paul
 
 # Nabídka v2 (8. 12. 2026) – silnější, ale jen pravdivá tvrzení
 
-Co smíme říct (ověřeno): autor knihy „Sea Holiday Survival Guide“, dostupné celosvětově na Amazon Kindle, a české verze „Dovolená u moře bez průšvihu“; hudební producent, skladby ve světových streamovacích službách (Spotify, Apple Music) a oficiální videoklipy na YouTube; DJ od roku 1999 a zhruba 15 let promotér akcí pro 1 000+ lidí; 3,6M+ zhlédnutí na TikToku, 96 % publika CZ + SK; PADI Advanced Open Water.
+Co smíme říct (ověřeno): autor knihy „Sea Holiday Survival Guide“, dostupné celosvětově na Amazon Kindle, a české verze „Dovolená u moře bez průšvihu“; hudební producent, skladby na Spotify a dalších streamovacích službách (Apple Music zatím neověřeno) a oficiální videoklipy na YouTube; DJ od roku 1999 a zhruba 15 let promotér akcí pro 1 000+ lidí; 3,6M+ zhlédnutí na TikToku, 96 % publika CZ + SK; PADI Advanced Open Water.
 Co neříkat: „bestseller“, počty prodaných knih, počty streamů, „mezinárodně známý“, nic, co hotel může ověřit a zjistit, že to není pravda.
 
 ## Hotel (EN)
@@ -117,7 +117,7 @@ Dear {Hotel} team,
 
 {1 specific sentence about them: house reef / party venue / Czech guests.}
 
-I'm Pavel Holeček, known as Sharky Paul: author of "Sea Holiday Survival Guide" (available worldwide on Amazon Kindle), shark educator, PADI Advanced Open Water diver, and a DJ and music producer whose tracks and official music videos are out on Spotify, Apple Music and YouTube. I've been behind the decks since 1999 and spent 15 years producing events for 1,000+ people.
+I'm Pavel Holeček, known as Sharky Paul: author of "Sea Holiday Survival Guide" (available worldwide on Amazon Kindle), shark educator, PADI Advanced Open Water diver, and a DJ and music producer whose tracks are out on Spotify and other streaming platforms, with official music videos on YouTube. I've been behind the decks since 1999 and spent 15 years producing events for 1,000+ people.
 
 My ocean videos have reached 3.6M+ views on TikTok, and 96% of my audience are Czech and Slovak travellers planning their next Red Sea holiday.
 
@@ -147,7 +147,7 @@ Předmět: Autor, DJ a edukátor o moři pro vaše klienty – Sharky Paul
 
 Dobrý den,
 
-jmenuji se Pavel Holeček a jako Sharky Paul se věnuji bezpečné dovolené u moře. Jsem autor průvodce „Dovolená u moře bez průšvihu“, jehož anglická verze „Sea Holiday Survival Guide“ je dostupná celosvětově na Amazon Kindle, potápěč PADI Advanced Open Water, DJ od roku 1999 a hudební producent s vlastními skladbami a videoklipy na Spotify, Apple Music a YouTube.
+jmenuji se Pavel Holeček a jako Sharky Paul se věnuji bezpečné dovolené u moře. Jsem autor průvodce „Dovolená u moře bez průšvihu“, jehož anglická verze „Sea Holiday Survival Guide“ je dostupná celosvětově na Amazon Kindle, potápěč PADI Advanced Open Water, DJ od roku 1999 a hudební producent s vlastními skladbami na Spotify a dalších streamovacích službách a videoklipy na YouTube.
 
 Moje videa mají na TikToku přes 3,6 milionu zhlédnutí a 96 % diváků jsou Češi a Slováci, kteří dovolenou u moře teprve plánují. Tedy přesně vaši budoucí klienti.
 
