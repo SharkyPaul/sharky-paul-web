@@ -141,3 +141,13 @@ description: Centrální přehled oslovených a připravených hotelů pro barte
 ## Jak tuto databázi aktualizovat
 
 Po každé odpovědi/odeslání: změnit stav ve sloupci **Stav** a doplnit **Datum**. Nový hotel přidat na konec příslušné sekce. Kontakty se skutečným jménem a mailem jsou zlato — doplnit do sloupce **Osoba**.
+
+## Vlna 3 – nabídka v2 (odesláno 8. 12. 2026 ve 22:07–22:10 z info@sharkypaul.com)
+
+| Hotel / CK | Kontakt | Stav | Follow-up |
+|---|---|---|---|
+| Three Corners Fayrouz Plaza (Port Ghalib) | info@threecorners.com | sent 8. 12. | 14. 12. |
+| Neptune Pwani (Zanzibar) | info.neptunezanzibar@neptunehotels.com | sent 8. 12. | 14. 12. |
+| Tulia Zanzibar | reservation@tuliazanzibar.com | sent 8. 12. | 14. 12. |
+| Swiss Inn Dahab | sales.sidahab@swissinn.net (z fact sheetu 2023) | sent 8. 12. | 14. 12. |
+| Fischer (CK) | marketing@fischer.cz | sent 8. 12. | 14. 12. |
