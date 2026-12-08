@@ -100,3 +100,65 @@ Pošlete mi prosím affiliate odkaz a podmínky a dejte vědět, jak se pojišt�
 S pozdravem
 Pavel Holeček – Sharky Paul
 ```
+
+---
+
+# Nabídka v2 (8. 12. 2026) – silnější, ale jen pravdivá tvrzení
+
+Co smíme říct (ověřeno): autor knihy „Sea Holiday Survival Guide“, dostupné celosvětově na Amazon Kindle, a české verze „Dovolená u moře bez průšvihu“; hudební producent, skladby ve světových streamovacích službách (Spotify, Apple Music) a oficiální videoklipy na YouTube; DJ od roku 1999 a zhruba 15 let promotér akcí pro 1 000+ lidí; 3,6M+ zhlédnutí na TikToku, 96 % publika CZ + SK; PADI Advanced Open Water.
+Co neříkat: „bestseller“, počty prodaných knih, počty streamů, „mezinárodně známý“, nic, co hotel může ověřit a zjistit, že to není pravda.
+
+## Hotel (EN)
+
+```
+Subject: Author, DJ & shark educator – a signature week for your guests at {Hotel}
+
+Dear {Hotel} team,
+
+{1 specific sentence about them: house reef / party venue / Czech guests.}
+
+I'm Pavel Holeček, known as Sharky Paul: author of "Sea Holiday Survival Guide" (available worldwide on Amazon Kindle), shark educator, PADI Advanced Open Water diver, and a DJ and music producer whose tracks and official music videos are out on Spotify, Apple Music and YouTube. I've been behind the decks since 1999 and spent 15 years producing events for 1,000+ people.
+
+My ocean videos have reached 3.6M+ views on TikTok, and 96% of my audience are Czech and Slovak travellers planning their next Red Sea holiday.
+
+For one week at {Hotel} I'd bring a complete guest experience:
+• a "Respect the Locals" ocean-safety and shark talk for your guests (Czech, Slovak or English),
+• two DJ nights: chill Afro by the pool and my own Afro Tribal Bounce in the evening,
+• 2 exclusive videos and 3 live streams to my Czech and Slovak audience,
+• professional photos and videos for your own channels.
+
+In return: an all-inclusive stay for two for 7 nights, ideally in {month} 2027. I cover my own flights.
+
+Media kit: https://sharkypaul.com/kit
+
+Could you forward this to your marketing or entertainment manager? I'd be happy to send available dates.
+
+Warm regards,
+Pavel Holeček – Sharky Paul
+Author · Shark educator · DJ & producer
+sharkypaul.com/kit · info@sharkypaul.com
+TikTok @sharkypaul.real · Instagram @sharky_paul_edu · YouTube @SharkyPaulOfficial
+```
+
+## Česká CK – Fischer (CZ, vykání)
+
+```
+Předmět: Autor, DJ a edukátor o moři pro vaše klienty – Sharky Paul
+
+Dobrý den,
+
+jmenuji se Pavel Holeček a jako Sharky Paul se věnuji bezpečné dovolené u moře. Jsem autor průvodce „Dovolená u moře bez průšvihu“, jehož anglická verze „Sea Holiday Survival Guide“ je dostupná celosvětově na Amazon Kindle, potápěč PADI Advanced Open Water, DJ od roku 1999 a hudební producent s vlastními skladbami a videoklipy na Spotify, Apple Music a YouTube.
+
+Moje videa mají na TikToku přes 3,6 milionu zhlédnutí a 96 % diváků jsou Češi a Slováci, kteří dovolenou u moře teprve plánují. Tedy přesně vaši budoucí klienti.
+
+Pro klienty ve vybraném hotelu z vaší nabídky nabízím večerní přednášku o žralocích a bezpečném šnorchlování, DJ večery, videa z pobytu s odkazem na Fischer a průvodce zdarma. Letenky si hradím sám, za to bych prosil o pobyt pro 2 osoby.
+
+Media kit: https://sharkypaul.com/kit
+
+Podrobnosti rád upřesním v krátkém telefonickém hovoru. Kdy by se vám hodil?
+
+S pozdravem
+Pavel Holeček – Sharky Paul
+autor · edukátor o moři · DJ a producent
+sharkypaul.com/kit · info@sharkypaul.com
+```
