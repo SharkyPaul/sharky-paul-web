@@ -33,7 +33,7 @@ export type MediaKitContent = {
   tiktokCta: string;
 };
 
-const IG = "https://www.instagram.com/sharky_paul_edu";
+const IG = "https://www.instagram.com/sharkypaul.real";
 const TIKTOK = "https://www.tiktok.com/@sharkypaul.real";
 
 export default function MediaKitPage({ c }: { c: MediaKitContent }) {

@@ -27,7 +27,7 @@ export type BookingContent = {
   listenCta: string;
 };
 
-const IG = "https://www.instagram.com/sharky_paul_edu";
+const IG = "https://www.instagram.com/sharkypaul.real";
 const SPOTIFY = "https://open.spotify.com/artist/2GHTzhhq2NyBqjfnpyXTme";
 
 export default function BookingPage({ c }: { c: BookingContent }) {

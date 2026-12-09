@@ -38,7 +38,7 @@ Could you forward this to your marketing or entertainment manager? Which week in
 Best regards,
 Pavel – Sharky Paul
 Shark educator & DJ · sharkypaul.com/kit · info@sharkypaul.com
-TikTok @sharkypaul.real · Instagram @sharky_paul_edu
+TikTok @sharkypaul.real · Instagram @sharkypaul.real
 ```
 
 ## B) Česká CK – Fischer / Čedok (CZ, vykání; Blue Style odmítl 8. 12.)
@@ -60,7 +60,7 @@ Kdy by se vám hodil krátký hovor?
 
 S pozdravem
 Pavel Holeček – Sharky Paul
-sharkypaul.com/kit · info@sharkypaul.com · TikTok @sharkypaul.real · Instagram @sharky_paul_edu
+sharkypaul.com/kit · info@sharkypaul.com · TikTok @sharkypaul.real · Instagram @sharkypaul.real
 ```
 
 ## C) Instagram DM hotelu (EN, posílá Pavel ze svého účtu)
@@ -137,7 +137,7 @@ Warm regards,
 Pavel Holeček – Sharky Paul
 Author · Shark educator · DJ & producer
 sharkypaul.com/kit · info@sharkypaul.com
-TikTok @sharkypaul.real · Instagram @sharky_paul_edu · YouTube @SharkyPaulOfficial
+TikTok @sharkypaul.real · Instagram @sharkypaul.real · YouTube @SharkyPaulOfficial
 ```
 
 ## Česká CK – Fischer (CZ, vykání)

@@ -38,7 +38,7 @@
 - Dovednost: sharky-paul-merch.
 
 ## Obsah a sítě
-- TikTok @sharkypaul.real, Instagram @sharky_paul_edu.
+- TikTok @sharkypaul.real, Instagram @sharkypaul.real.
 - Dovednosti: sharky-paul-reach, sharky-paul-recyklace, sharky-paul-tiktok-review, sharky-paul-socialni-kalendar.
 - Jeden call to action na tři videa. Hook nesmí slibovat něco, co video nesplní.
 - Druh zvířete vždy „žralok dlouhoploutvý“ (longimanus), nikdy „bílý“.
