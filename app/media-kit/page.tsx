@@ -35,7 +35,7 @@ const c: MediaKitContent = {
     { value: "476K", label: "zhlédnutí nejsilnějšího videa (rada pro dovolenou v Egyptě)" },
     { value: "20", label: "videí přes 50 tisíc zhlédnutí, z toho 7 přes 100 tisíc" },
     { value: "16,8K", label: "medián zhlédnutí na jedno video" },
-    { value: "37K", label: "sledujících na Instagramu" },
+    { value: "5,3K+", label: "sdílení nejsilnějšího videa (lidé ho posílají těm, kdo letí k moři)" },
   ],
   aboutTitle: "Publikum a přístup",
   about: [

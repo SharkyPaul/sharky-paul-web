@@ -16,6 +16,6 @@ Pravidla:
 - Odmítnutí nevyžaduje odpověď. Kdo odmítl, toho neoslovuj dřív než před další sezónou.
 - Odpovědi partnerům se posílají jen po Pavlově schválení. Nabídky a follow-upy hotelům smí Claude poslat sám.
 - Follow-up 1 za 4–5 pracovních dnů, follow-up 2 za dalších 7–10 dnů.
-- Čísla jen z media kitu (3,6M+ zhlédnutí, 1,6M za 12 měsíců, 476K nejlepší video, 37K Instagram, 96 % CZ + SK).
+- Čísla jen z media kitu (3,6M+ zhlédnutí, 1,6M za 12 měsíců, 476K nejlepší video, 5,3K+ sdílení nejlepšího videa; Instagram čísla neuvádět, 96 % CZ + SK).
 
 Výstup pro Pavla: max. 5 řádků (kdo odpověděl, co chce, co navrhuješ) a pod tím návrhy odpovědí jako bloky ke zkopírování. Stav zapiš do content/outreach/hotely.csv.

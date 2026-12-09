@@ -4,7 +4,7 @@ import MediaKitPage, { type MediaKitContent } from "../../components/MediaKitPag
 export const metadata: Metadata = {
   title: "Media Kit – Sharky Paul: reach, UGC, partnerships",
   description:
-    "Sharky Paul media kit for hotels, resorts, dive centres and travel agencies: 3.6M+ TikTok views (1.6M in the past year), 37K Instagram followers.",
+    "Sharky Paul media kit for hotels, resorts, dive centres and travel agencies: 3.6M+ TikTok views (1.6M in the past year), 5.3K+ shares of the top video.",
   alternates: { canonical: "/en/media-kit", languages: { en: "/en/media-kit", cs: "/media-kit", "x-default": "/en/media-kit" } },
   openGraph: {
     type: "website",
@@ -35,7 +35,7 @@ const c: MediaKitContent = {
     { value: "476K", label: "views on the top video (an Egypt holiday safety tip)" },
     { value: "20", label: "videos with 50K+ views, 7 of them over 100K" },
     { value: "16.8K", label: "median views per video" },
-    { value: "37K", label: "Instagram followers" },
+    { value: "5.3K+", label: "shares of the top video (people send it to friends flying to the sea)" },
   ],
   aboutTitle: "Audience and approach",
   about: [
