@@ -23,8 +23,7 @@ Zkontrolováno a nastaveno přes web: veřejný účet, zobrazování ve vyhled�
 
 ## Úkol pro Pavla (telefon)
 
-- Nastavení → Sdílení a opakované použití: zapnout remixy a další použití a stahování.
-- Nastavení → Následování a pozvánky: zapnout „Označit k posouzení“.
+- HOTOVO 12. 12. (Pavel přes Muse): remixy, stahování, nahrávání v nejvyšší kvalitě, překlad textu i hlasu v reelsech. „Označit k posouzení“ na účtu zatím není.
 - U každého nového reelsu: zapnout „Přeložit reels“ a přidat polohu.
 
 - Instagram → Nastavení → Využití dat a kvalita médií → zapnout „Nahrávat v nejvyšší kvalitě“.
