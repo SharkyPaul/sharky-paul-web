@@ -21,7 +21,7 @@ cil_do: 2027-01-08
 - **AXA (přes agenturu MarketUp):** nabídla roční pojištění zdarma za výstupy a affiliate, protože „dosahy jsou slabé“. Pavel odpověděl 7. 12. s doplňujícími otázkami, čekáme.
 - **ERGO (dřív ERV):** předali nabídku kolegyni a agentuře LCG New Media, ozvou se do pár dní.
 - **Subscribe (agentura):** zatím ne, do budoucna možná.
-- **Produkty:** e-book CZ (Payhip, 149 Kč), EN (Payhip a Kindle), 2 klipy na YouTube, web s media kitem a formulářem /poptavka.
+- **Produkty:** e-book CZ (Payhip, 149 Kč), EN (jen Payhip; Kindle účet zrušen 10. 12. 2026), 2 klipy na YouTube, web s media kitem a formulářem /poptavka.
 - **Data TikToku:** nejvíc uložení a sdílení mají praktické rady na dovolenou v Egyptě. Sledující přibývají pomalu (0,7 % diváků jde na profil).
 
 **Hlavní poučení:** firmy (AXA) koukají na **čerstvé dosahy**, ne na celkové číslo 3,6 M. Bez pár silných videí za poslední měsíc budou odpovědi slabé. Obsah a obchod musí běžet spolu.

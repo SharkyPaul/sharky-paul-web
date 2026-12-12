@@ -148,6 +148,6 @@ Po každé odpovědi/odeslání: změnit stav ve sloupci **Stav** a doplnit **Da
 |---|---|---|---|
 | Three Corners Fayrouz Plaza (Port Ghalib) | info@threecorners.com | sent 8. 12. | 14. 12. |
 | Neptune Pwani (Zanzibar) | info.neptunezanzibar@neptunehotels.com | sent 8. 12. | 14. 12. |
-| Tulia Zanzibar | reservation@tuliazanzibar.com | ODMÍTLI 9. 12. (nehledají spolupráce, jen placený pobyt) | – |
+| Tulia Zanzibar | reservation@tuliazanzibar.com | K JEDNÁNÍ: 9. 12. content spolupráci teď nehledají, ale rádi Pavla ubytují; Eva Křivánková (Češka): „jestli se sem rozhodnete vyrazit, ozvěte se, něco vymyslíme“ | Píše jen Pavel, až bude termín. Žádné automatické e-maily. |
 | Swiss Inn Dahab | sales.sidahab@swissinn.net (z fact sheetu 2023) | sent 8. 12. | 14. 12. |
 | Fischer (CK) | marketing@fischer.cz | sent 8. 12. | 14. 12. |
