@@ -40,6 +40,7 @@ Ověřeno: 12. 12. 2026 dopoledne. Prošel jsem každé vlákno v Gmailu (sharky
 | Three Corners Fayrouz Plaza | info@threecorners.com | 8. 12. (ze Zoho) | follow-up od 15. 12., bez zmínky o Amazonu |
 | Neptune Pwani (Zanzibar) | info.neptunezanzibar@neptunehotels.com | 8. 12. (ze Zoho) | follow-up od 15. 12., bez zmínky o Amazonu |
 | Swiss Inn Dahab | sales.sidahab@swissinn.net | 8. 12. (ze Zoho) | follow-up od 15. 12., bez zmínky o Amazonu |
+| Alexandria (CK) | Petr Šatný, marketingový ředitel, petr.satny@alexandria.cz | 10. 12.; přišla jen automatická odpověď „mimo kancelář do 14. 11.“ (zřejmě zapomenutá, nebo myšleno 14. 12.). Není to odmítnutí. | follow-up od 16. 12. |
 | ST-potápění | info@st-potapeni.cz | 4. 12., follow-up 9. 12. | poslední follow-up od 16. 12. |
 | Influencom | rejmon@influencom.cz | 4. 12., follow-up 9. 12. | poslední follow-up od 16. 12. |
 | Hudba: Afro House United, Mr Afro Deep blog, Afu DJ Kenya | info@afrohouseunited.com, mrafrodeepblog@gmail.com, afudjkenya@gmail.com | 8. 12., promo Nuru ya Usiku | follow-up od 15. 12. |
@@ -70,7 +71,6 @@ Poznámka: 9. 12. odešly follow-upy ST-potápění a Influencomu omylem i na in
 | Levnocestování | spoluprace@levnocestovani.cz | 17. 11., 24. 11., 3. 12. |
 | divers.cz | adam@divers.cz | 17. 11., 24. 11., 3. 12. |
 | Join UP | info@joinup.cz | 13. 11., 19. 11., 27. 11. |
-| Alexandria (CK) | petr.satny@alexandria.cz | podle poznámek oslovena už dřív, 10. 12. omylem znovu (přišla automatická odpověď: mimo kancelář). Dál nepsat. |
 
 ## Osloveno dřív, e-mail jsem v dostupné poště nenašel
 

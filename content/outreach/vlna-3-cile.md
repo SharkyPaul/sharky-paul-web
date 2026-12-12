@@ -60,6 +60,6 @@ Už osloveno, **znovu nepsat** (každý dostal nabídku a 1–2 follow-upy, bez 
 - CK a portály: Exim, TUI, Invia, Alexandria, Slevomat, levnocestovani.cz, JoinUp, Divers.cz, ST-potapeni, Influencom.
 - Ostatní: Fuvahmulah Shark Lab, Neptunic, Poseidon, SopraSub (odpověděli: platí 5 c za TikTok/Shorts, 10 c za FB/YT/IG – zřejmě za interakci, čeká na Pavla).
 
-**Chyba 10. 12. 2026:** omylem odešel druhý e-mail Blue Style (marketing@blue-style.cz; odpověď Nikoly Hejdové: už odmítli, zájem nemají) a Alexandria (petrsatny@alexandria.cz). Oba uzavřeno, dál nepsat. Před každým odesláním projít tento seznam a Gmail (Odeslané).
+**Chyba 10. 12. 2026:** omylem odešel druhý e-mail Blue Style (marketing@blue-style.cz; odpověď Nikoly Hejdové: už odmítli, zájem nemají) a Alexandria (petrsatny@alexandria.cz). Blue Style uzavřeno. Alexandria NENÍ uzavřená: v poště je jen automatická odpověď „mimo kancelář“, follow-up od 16. 12. (viz STAV-OSLOVENI.md). Před každým odesláním projít tento seznam a Gmail (Odeslané).
 
 **Skutečně nové cíle:** Three Corners Fayrouz Plaza, Neptune Pwani, Tulia Zanzibar, Swiss Inn Dahab (e-mail ověřit), Fischer CK.
