@@ -9,6 +9,17 @@ const YEAR = 60 * 60 * 24 * 365;
 export function proxy(request: NextRequest) {
   const url = request.nextUrl;
 
+  // Rozbité odkazy z e-mailů: Gmail z odkazu udělá např. /kit&source=gmail&ust=…&sa=E.
+  // Takovou adresu pošleme na čistou stránku (/kit), aby hotel nedostal chybu 404.
+  if (url.pathname !== "/") {
+    const raw = url.pathname;
+    const cut = raw.search(/&|%26/i);
+    if (cut > 0) {
+      return NextResponse.redirect(new URL(raw.slice(0, cut) || "/", request.url), 301);
+    }
+    return NextResponse.next();
+  }
+
   // Ruční volba češtiny z přepínače (EN → CZ): zapamatovat a vrátit čistou adresu.
   if (url.searchParams.get("lang") === "cs") {
     const res = NextResponse.redirect(new URL("/", request.url), 307);
@@ -34,5 +45,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: "/",
+  matcher: ["/", "/((?!_next/).*(?:&|%26).*)"],
 };
