@@ -55,7 +55,7 @@ Pozn.: Čedok stránky hotelů jsem četl přes uloženou kopii (stored copy), d
 Už osloveno, **znovu nepsat** (každý dostal nabídku a 1–2 follow-upy, bez kladné odpovědi):
 - Hotely Egypt: Blend Elphistone, Shoni Bay, Dream Lagoon / Grand Lagoon (2 adresy), Pickalbatros (2×), Jaz (info@, centralreservation@, Makadi cluster), Steigenberger Alaya a Aqua Magic, Sunrise, Titanic Beach, Fort Arabesque, Amwaj Beach Club, Jannah (Amarina), Gorgonia Beach, Brayka Bay, Soulotel Emerald, Malikia Abu Dabbab.
 - Sal: Meliá Tortuga, Robinson Cabo Verde, Atlantic Star, Oásis Salinas Sea a Belorizonte.
-- Odmítli: The Oasis Marsa Alam, Čedok (23. 11.), Blue Style, Subscribe.
+- Odmítli: The Oasis Marsa Alam, Čedok (23. 11.), Blue Style, Subscribe (8. 12.), ERV / ERGO Cestovní pojišťovna (10. 12., Patricie Macelová; nekontaktovat).
 - Centra: Dahab Divers, Bedouin Divers Dahab; Sataya Dive Club a Marsa Shagra (oslovena 1. 11., před pravidlem „ne centra kolem Marsa Alamu“ – už nepsat).
 - CK a portály: Exim, TUI, Invia, Alexandria, Slevomat, levnocestovani.cz, JoinUp, Divers.cz, ST-potapeni, Influencom.
 - Ostatní: Fuvahmulah Shark Lab, Neptunic, Poseidon, SopraSub (odpověděli: platí 5 c za TikTok/Shorts, 10 c za FB/YT/IG – zřejmě za interakci, čeká na Pavla).
