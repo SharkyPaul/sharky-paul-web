@@ -17,7 +17,15 @@ Zdroj: 29 uložených příspěvků na @sharkypaul.real. Četl jsem popisky. Zvu
 - Vyfouknutí masky bez rukou.
 - Potápěčské signály rukama (navazuje na tabulku signálů v e-booku → odkaz sharkypaul.com/kniha).
 
+## Nastavení účtu (z videa @rd.visuals_, 12. 12. 2026)
+
+Zkontrolováno a nastaveno přes web: veřejný účet, zobrazování ve vyhledávačích (Google) zapnuto, sdílení příběhů, příspěvky a reelsy v příbězích, repostování zapnuto, vložení na weby zapnuto (Claude zapnul 12. 12.).
+
 ## Úkol pro Pavla (telefon)
+
+- Nastavení → Sdílení a opakované použití: zapnout remixy a další použití a stahování.
+- Nastavení → Následování a pozvánky: zapnout „Označit k posouzení“.
+- U každého nového reelsu: zapnout „Přeložit reels“ a přidat polohu.
 
 - Instagram → Nastavení → Využití dat a kvalita médií → zapnout „Nahrávat v nejvyšší kvalitě“.
 - Při každém nahrání videa zvolit poměr 9:16.
