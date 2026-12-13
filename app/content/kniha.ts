@@ -22,7 +22,7 @@ export const knihaCs: StepContent = {
     width: 800,
     height: 1280,
   },
-  topCta: { label: "Koupit e-book za 149 Kč", url: "/kup", note: "PDF ke stažení hned po zaplacení · 10 Kč z každého kusu na ochranu žraloků" },
+  topCta: { label: "Koupit e-book za 149 Kč", url: "/kup", note: "PDF ke stažení hned po zaplacení, hodí se i jako dárek na poslední chvíli · 10 Kč z každého kusu na ochranu žraloků" },
   steps: [
     {
       title: "První pomoc u moře",

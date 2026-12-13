@@ -109,7 +109,7 @@ export default function StepArticle({ c }: { c: StepContent }) {
         <div className="eyebrow-sm">{c.eyebrow}</div>
         <h1>{c.title}</h1>
         <p className="article-lead">{c.lead}</p>
-        {c.heroImage && <Figure img={c.heroImage} />}
+        {/* Tlačítko nákupu nad obálkou, aby bylo na mobilu vidět hned (14. 12. 2026). */}
         {c.topCta && (
           <div className="hero-cta article-topcta">
             <a href={c.topCta.url} className="btn solid">
@@ -118,6 +118,7 @@ export default function StepArticle({ c }: { c: StepContent }) {
             {c.topCta.note && <span className="article-topcta-note">{c.topCta.note}</span>}
           </div>
         )}
+        {c.heroImage && <Figure img={c.heroImage} />}
         <ShareButtons url={c.url} text={c.shareText} lang={c.lang} />
 
         <ol className="myth-list">
