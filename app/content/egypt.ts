@@ -108,6 +108,7 @@ export const egyptCs: StepContent = {
   relatedTitle: "Přečti si také",
   related: [
     { label: "Šnorchlování v Rudém moři bezpečně: 9 pravidel", url: "/snorchlovani-rude-more" },
+    { label: "Žraloci v Rudém moři: 8 druhů, které můžeš potkat", url: "/zraloci-v-rudem-mori" },
     { label: "Žraloci v Egyptě – jak velké je riziko a jak se chovat", url: "/zraloci-v-egypte" },
     { label: "Co dělat, když potkáš žraloka – krok za krokem", url: "/co-delat-kdyz-potkas-zraloka" },
     { label: "9 mýtů o žralocích, kterým lidé věří", url: "/myty-o-zralocich" },
@@ -206,6 +207,7 @@ export const egyptEn: StepContent = {
   relatedTitle: "Also read",
   related: [
     { label: "Safe snorkeling in the Red Sea: 9 rules", url: "/en/red-sea-snorkeling-safety" },
+    { label: "Sharks of the Red Sea: 8 species you may meet", url: "/en/red-sea-sharks" },
     { label: "Megalodon: is it still alive? Facts and myths", url: "/en/megalodon-shark" },
     { label: "What to do if you see a shark – step by step", url: "/en/what-to-do-if-you-see-a-shark" },
     { label: "9 shark myths people still believe", url: "/en/shark-myths" },

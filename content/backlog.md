@@ -11,7 +11,7 @@
 - [x] Nebezpečná zvířata u pláží v Egyptě: na co šlapeš / Dangerous marine animals on Egypt's beaches: what you step on — /nebezpecna-morska-zvirata-egypt, /en/dangerous-marine-animals-egypt
 - [x] Jak žralok vnímá svět: 6 smyslů / How sharks sense the world: 6 senses — /jak-zralok-vnima-svet, /en/how-sharks-sense-the-world
 - [x] Šnorchlování v Rudém moři bezpečně / Safe snorkelling in the Red Sea — /snorchlovani-rude-more, /en/red-sea-snorkeling-safety (7. 12.)
-- [ ] Žraloci v Rudém moři: které druhy můžeš potkat / Sharks of the Red Sea: species you may meet
+- [x] Žraloci v Rudém moři: které druhy můžeš potkat / Sharks of the Red Sea: species you may meet — /zraloci-v-rudem-mori, /en/red-sea-sharks (14. 12.)
 - [x] Proč oceán potřebuje žraloky / Why the ocean needs sharks — /proc-ocean-potrebuje-zraloky, /en/why-the-ocean-needs-sharks (1. 12.)
 - [x] Odpuzovače žraloků: co funguje a co ne — /odpuzovace-zraloku (CZ 28. 11.), /en/shark-repellents (EN 29. 11.) / Shark repellents: what works and what doesn't
 - [ ] První kroky po kousnutí žralokem / First steps after a shark bite
