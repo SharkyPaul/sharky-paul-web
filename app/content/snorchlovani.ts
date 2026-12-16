@@ -123,6 +123,7 @@ export const snorchlovaniCs: StepContent = {
   related: [
     { label: "Šnorchlování v Egyptě: co si zabalit (checklist zdarma)", url: "/egypt" },
     { label: "Na co v Egyptě šlapeš – 7 nebezpečných zvířat u pláže", url: "/nebezpecna-morska-zvirata-egypt" },
+    { label: "Žraloci v Rudém moři: 8 druhů, které můžeš potkat", url: "/zraloci-v-rudem-mori" },
     { label: "Žraloci v Egyptě – jak velké je riziko a jak se chovat", url: "/zraloci-v-egypte" },
     { label: "Co dělat, když potkáš žraloka – krok za krokem", url: "/co-delat-kdyz-potkas-zraloka" },
   ],
@@ -229,6 +230,7 @@ export const snorchlovaniEn: StepContent = {
   related: [
     { label: "Dangerous marine animals on Egypt's beaches – what you step on", url: "/en/dangerous-marine-animals-egypt" },
     { label: "What to do if you see a shark – step by step", url: "/en/what-to-do-if-you-see-a-shark" },
+    { label: "Sharks of the Red Sea: 8 species you may meet", url: "/en/red-sea-sharks" },
     { label: "9 shark myths people still believe", url: "/en/shark-myths" },
     { label: "Snorkeling in Egypt: packing checklist (Czech)", url: "/egypt" },
   ],

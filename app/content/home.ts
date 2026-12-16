@@ -169,9 +169,15 @@ const csRaw: HomeContent = {
     shareText: "Příručka zdarma: Jak se chovat bezpečně v přítomnosti žraloků 🦈",
     reads: [
       {
+        href: "/zraloci-v-rudem-mori",
+        title: "Žraloci v Rudém moři: 8 druhů",
+        text: "Dlouhoploutví na Elphinstone, kladivouni na Daedalu, liškouni na vzdálených útesech. Kde, kdy a jak se k nim chovat. Novinka.",
+        go: "Číst článek",
+      },
+      {
         href: "/snorchlovani-rude-more",
         title: "Šnorchlování v Rudém moři bezpečně",
-        text: "Největší riziko šnorchlařů nejsou žraloci, ale utonutí. 9 pravidel podle DAN a NOAA. Novinka.",
+        text: "Největší riziko šnorchlařů nejsou žraloci, ale utonutí. 9 pravidel podle DAN a NOAA.",
         go: "Číst článek",
       },
       {
@@ -428,9 +434,15 @@ export const en: HomeContent = {
     shareText: "Free shark safety guide 🦈",
     reads: [
       {
+        href: "/en/red-sea-sharks",
+        title: "Sharks of the Red Sea: 8 species",
+        text: "Oceanic whitetips at Elphinstone, hammerheads at Daedalus, threshers on offshore reefs. Where, when and how to behave. New.",
+        go: "Read the article",
+      },
+      {
         href: "/en/red-sea-snorkeling-safety",
         title: "Safe snorkeling in the Red Sea",
-        text: "The biggest risk for snorkelers isn't sharks – it's drowning. 9 rules based on DAN and NOAA. New.",
+        text: "The biggest risk for snorkelers isn't sharks – it's drowning. 9 rules based on DAN and NOAA.",
         go: "Read the article",
       },
       {
