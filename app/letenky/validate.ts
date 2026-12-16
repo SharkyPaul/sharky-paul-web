@@ -51,10 +51,14 @@ export function validateTrip(input: TripInput, today: string): FieldErrors {
   return errors;
 }
 
-/** Odkaz na Google Flights. Google nemá veřejné API ani zdokumentovaný formát odkazu;
- *  předvyplnění trasy a termínu je nutné ověřit ruční zkouškou (otevřený bod v Issue #2). */
+/** Odkaz na Google Flights. Google nemá veřejné API ani zdokumentovaný formát odkazu.
+ *  Formát ověřen ručně v Chrome 16. 12. 2026 (Issue #2):
+ *   - „Flights to X airport from Y airport on DATE through DATE“ → zpáteční, obě data vyplněná
+ *   - „… on DATE oneway“ → jednosměrná; bez „oneway“ Google sám doplní zpáteční let
+ *   - slovo „airport“ je nutné: samotné „SID“ Google přečetl jako město Šid místo Salu
+ *  Formát „Flights from X to Y on DATE“ trasu NEpředvyplnil. */
 export function buildGoogleFlightsUrl(input: TripInput): string {
-  const parts = [`Flights from ${input.from} to ${input.to} on ${input.depart}`];
-  if (input.back) parts.push(`returning ${input.back}`);
-  return `https://www.google.com/travel/flights?q=${encodeURIComponent(parts.join(" "))}`;
+  const base = `Flights to ${input.to} airport from ${input.from} airport on ${input.depart}`;
+  const q = input.back ? `${base} through ${input.back}` : `${base} oneway`;
+  return `https://www.google.com/travel/flights?q=${encodeURIComponent(q)}`;
 }
