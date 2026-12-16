@@ -55,7 +55,6 @@ export const DESTINATIONS: Airport[] = [
   { code: "SID", label: "Sal, Kapverdy (SID)" },
 ];
 
-export const ALL_CODES = new Set<string>([
-  ...ORIGINS.flatMap((g) => g.airports.map((a) => a.code)),
-  ...DESTINATIONS.map((a) => a.code),
-]);
+/** Odlet jen z evropských pilotních letišť, přílet jen do pilotních cílů (audit GPT: RMF→PRG nesmí projít). */
+export const ORIGIN_CODES = new Set<string>(ORIGINS.flatMap((g) => g.airports.map((a) => a.code)));
+export const DESTINATION_CODES = new Set<string>(DESTINATIONS.map((a) => a.code));

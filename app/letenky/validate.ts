@@ -1,4 +1,4 @@
-import { ALL_CODES } from "./airports";
+import { ORIGIN_CODES, DESTINATION_CODES } from "./airports";
 
 export interface TripInput {
   from: string;
@@ -14,7 +14,20 @@ export interface FieldErrors {
   back?: string;
 }
 
-const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const DATE_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
+
+/** Skutečný kalendářní den ve tvaru YYYY-MM-DD (odmítne 2027-02-31, 2027-99-99, 2027-02-29; přijme 2028-02-29). */
+export function isRealDate(value: string): boolean {
+  const m = DATE_RE.exec(value);
+  if (!m) return false;
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  const d = Number(m[3]);
+  if (y < 1900 || y > 2999 || mo < 1 || mo > 12 || d < 1) return false;
+  const leap = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+  const days = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][mo - 1];
+  return d <= days;
+}
 
 /** Dnešní datum v místním čase uživatele jako YYYY-MM-DD. */
 export function todayLocal(now: Date = new Date()): string {
@@ -28,20 +41,17 @@ export function todayLocal(now: Date = new Date()): string {
 export function validateTrip(input: TripInput, today: string): FieldErrors {
   const errors: FieldErrors = {};
 
-  if (!ALL_CODES.has(input.from)) errors.from = "Vyberte letiště odletu ze seznamu.";
-  if (!ALL_CODES.has(input.to)) errors.to = "Vyberte cílové letiště ze seznamu.";
-  if (!errors.from && !errors.to && input.from === input.to) {
-    errors.to = "Letiště odletu a cíle musí být různá.";
-  }
+  if (!ORIGIN_CODES.has(input.from)) errors.from = "Vyberte letiště odletu ze seznamu.";
+  if (!DESTINATION_CODES.has(input.to)) errors.to = "Vyberte cílové letiště ze seznamu.";
 
-  if (!DATE_RE.test(input.depart)) {
+  if (!isRealDate(input.depart)) {
     errors.depart = "Vyberte datum odletu.";
   } else if (input.depart < today) {
     errors.depart = "Datum odletu nesmí být v minulosti.";
   }
 
   if (input.back) {
-    if (!DATE_RE.test(input.back)) {
+    if (!isRealDate(input.back)) {
       errors.back = "Datum návratu není platné.";
     } else if (!errors.depart && input.back < input.depart) {
       errors.back = "Návrat nesmí být dřív než odlet.";

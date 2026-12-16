@@ -99,8 +99,17 @@ export default function LetenkyPage() {
         </p>
       )}
       {url && (
-        <p className="app-note">Odkaz se otevře v nové kartě. Cenu a podmínky vždy ověřte u poskytovatele.</p>
+        <p className="app-note">
+          Odkaz se otevře v nové kartě. Po otevření ověřte předvyplněnou trasu a termín; pokud údaje chybí, zadejte je
+          ručně. Cenu a podmínky vždy ověřte u poskytovatele.
+        </p>
       )}
+      <p className="app-note">
+        Nefunguje předvyplnění?{" "}
+        <a href="https://www.google.com/travel/flights" target="_blank" rel="noopener noreferrer" className="link">
+          Otevřít Google Flights bez předvyplnění
+        </a>
+      </p>
     </main>
   );
 }
