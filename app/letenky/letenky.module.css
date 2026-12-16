@@ -1,0 +1,47 @@
+/* Formulář /letenky – barvy a rozměry podle design systému „Sestup“ (globals.css). */
+.form {
+  display: grid;
+  gap: 20px;
+  margin-top: 28px;
+  max-width: 32em;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-size: 15px;
+  color: var(--mist);
+}
+
+.control {
+  min-height: 50px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid var(--hair2);
+  background: rgba(2, 10, 21, 0.35);
+  color: var(--pearl);
+  font: inherit;
+  font-size: 17px;
+  color-scheme: dark;
+}
+
+.control:focus-visible {
+  outline: 2px solid var(--glow);
+  outline-offset: 2px;
+}
+
+.control[aria-invalid="true"] {
+  border-color: #ff8a80;
+}
+
+.error {
+  font-size: 14.5px;
+  color: #ffb4a8;
+}
+
+.submit {
+  justify-self: start;
+}

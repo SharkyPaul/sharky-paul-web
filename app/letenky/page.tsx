@@ -3,12 +3,11 @@
 import { useState } from "react";
 import { DESTINATIONS, ORIGINS } from "./airports";
 import { buildGoogleFlightsUrl, todayLocal, validateTrip, type FieldErrors, type TripInput } from "./validate";
-
-const FIELD = "rounded border border-neutral-600 bg-transparent px-3 py-2";
+import s from "./letenky.module.css";
 
 function ErrorText({ field, errors }: { field: keyof FieldErrors; errors: FieldErrors }) {
   return errors[field] ? (
-    <span id={`${field}-error`} role="alert" className="text-sm text-red-400">
+    <span id={`${field}-error`} role="alert" className={s.error}>
       {errors[field]}
     </span>
   ) : null;
@@ -39,17 +38,17 @@ export default function LetenkyPage() {
   }
 
   return (
-    <main className="mx-auto max-w-xl px-4 py-12">
-      <h1 className="text-3xl font-bold">Hledání letenek</h1>
-      <p className="mt-3 text-neutral-300">
+    <main className="app">
+      <h1>Hledání letenek</h1>
+      <p className="app-lead">
         Zadejte trasu a termín. Připravíme odkaz na Google Flights, kde si můžete prohlédnout dostupnost a ceny.
         Rezervace a platba probíhají přímo u vybraného poskytovatele.
       </p>
 
-      <form onSubmit={onSubmit} noValidate className="mt-8 grid gap-4">
-        <label className="grid gap-1">
-          <span>Odlet z</span>
-          <select value={input.from} onChange={(e) => update("from", e.target.value)} className={FIELD} {...errorProps("from")}>
+      <form onSubmit={onSubmit} noValidate className={s.form}>
+        <label className={s.field}>
+          <span className={s.label}>Odlet z</span>
+          <select value={input.from} onChange={(e) => update("from", e.target.value)} className={s.control} {...errorProps("from")}>
             {ORIGINS.map((group) => (
               <optgroup key={group.country} label={group.country}>
                 {group.airports.map((a) => (
@@ -63,9 +62,9 @@ export default function LetenkyPage() {
           <ErrorText field="from" errors={errors} />
         </label>
 
-        <label className="grid gap-1">
-          <span>Let do</span>
-          <select value={input.to} onChange={(e) => update("to", e.target.value)} className={FIELD} {...errorProps("to")}>
+        <label className={s.field}>
+          <span className={s.label}>Let do</span>
+          <select value={input.to} onChange={(e) => update("to", e.target.value)} className={s.control} {...errorProps("to")}>
             {DESTINATIONS.map((a) => (
               <option key={a.code} value={a.code}>
                 {a.label}
@@ -75,29 +74,32 @@ export default function LetenkyPage() {
           <ErrorText field="to" errors={errors} />
         </label>
 
-        <label className="grid gap-1">
-          <span>Datum odletu</span>
-          <input type="date" min={today} value={input.depart} onChange={(e) => update("depart", e.target.value)} className={FIELD} {...errorProps("depart")} />
+        <label className={s.field}>
+          <span className={s.label}>Datum odletu</span>
+          <input type="date" min={today} value={input.depart} onChange={(e) => update("depart", e.target.value)} className={s.control} {...errorProps("depart")} />
           <ErrorText field="depart" errors={errors} />
         </label>
 
-        <label className="grid gap-1">
-          <span>Datum návratu (nepovinné)</span>
-          <input type="date" min={input.depart || today} value={input.back} onChange={(e) => update("back", e.target.value)} className={FIELD} {...errorProps("back")} />
+        <label className={s.field}>
+          <span className={s.label}>Datum návratu (nepovinné)</span>
+          <input type="date" min={input.depart || today} value={input.back} onChange={(e) => update("back", e.target.value)} className={s.control} {...errorProps("back")} />
           <ErrorText field="back" errors={errors} />
         </label>
 
-        <button type="submit" className="rounded bg-sky-700 px-4 py-2 font-semibold">
+        <button type="submit" className={`btn solid ${s.submit}`}>
           Připravit odkaz
         </button>
       </form>
 
       {url && (
-        <p className="mt-6">
-          <a href={url} target="_blank" rel="noopener noreferrer" className="inline-block rounded border border-sky-600 px-4 py-2 font-semibold">
+        <p className="app-actions">
+          <a href={url} target="_blank" rel="noopener noreferrer" className="btn">
             Otevřít Google Flights
           </a>
         </p>
+      )}
+      {url && (
+        <p className="app-note">Odkaz se otevře v nové kartě. Cenu a podmínky vždy ověřte u poskytovatele.</p>
       )}
     </main>
   );
