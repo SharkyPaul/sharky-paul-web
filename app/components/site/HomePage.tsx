@@ -41,6 +41,9 @@ export default function HomePage({ c }: { c: HomeContent }) {
               <a href={c.hero.ctaSecondHref} className="link">
                 {c.hero.ctaSecond}
               </a>
+              <a href="/letenky" className="btn">
+                {isCs ? "Vyhledat letenky" : "Find flights (CZ)"}
+              </a>
             </div>
           </div>
           {isCs ? (
