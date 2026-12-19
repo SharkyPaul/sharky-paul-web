@@ -1,0 +1,764 @@
+{
+  "verifiedAt": "2026-12-19T17:16:00Z",
+  "source": "Kiwi.com (ceny za 1 dospělého, zpáteční, v době ověření)",
+  "routes": {
+    "VIE-RMF": {
+      "from": "VIE",
+      "to": "RMF",
+      "nights": "7–8",
+      "query": "VIE → RMF on 15/01/2027–28/02/2027, 1 adult, 7–8 nights [≤1 stops/sector; no self-transfer]",
+      "offers": [
+        {
+          "price": 7681,
+          "currency": "CZK",
+          "depart": "2027-02-24",
+          "back": "2027-03-03",
+          "airlines": [
+            "Air Cairo"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "VIE",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "VIE"
+          ],
+          "hours": 8.5,
+          "checkedBag": 1,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/kgqussymkz"
+        },
+        {
+          "price": 7953,
+          "currency": "CZK",
+          "depart": "2027-02-17",
+          "back": "2027-02-24",
+          "airlines": [
+            "Air Cairo"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "VIE",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "VIE"
+          ],
+          "hours": 8.5,
+          "checkedBag": 1,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/r7xdjm7mym"
+        },
+        {
+          "price": 8165,
+          "currency": "CZK",
+          "depart": "2027-02-10",
+          "back": "2027-02-17",
+          "airlines": [
+            "Air Cairo"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "VIE",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "VIE"
+          ],
+          "hours": 8.5,
+          "checkedBag": 1,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/g7nv8xuyng"
+        },
+        {
+          "price": 8166,
+          "currency": "CZK",
+          "depart": "2027-02-03",
+          "back": "2027-02-10",
+          "airlines": [
+            "Air Cairo"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "VIE",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "VIE"
+          ],
+          "hours": 8.5,
+          "checkedBag": 1,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/gb9k8nsjku"
+        },
+        {
+          "price": 8166,
+          "currency": "CZK",
+          "depart": "2027-01-27",
+          "back": "2027-02-03",
+          "airlines": [
+            "Air Cairo"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "VIE",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "VIE"
+          ],
+          "hours": 8.5,
+          "checkedBag": 1,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/g5zq4w2ts5"
+        }
+      ]
+    },
+    "PRG-SID": {
+      "from": "PRG",
+      "to": "SID",
+      "nights": "7–8",
+      "query": "PRG → SID on 15/01/2027–28/02/2027, 1 adult, 7–8 nights [≤1 stops/sector; no self-transfer]",
+      "offers": [
+        {
+          "price": 11664,
+          "currency": "CZK",
+          "depart": "2027-02-22",
+          "back": "2027-03-03",
+          "airlines": [
+            "TAP Portugal"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "PRG",
+            "LIS",
+            "SID"
+          ],
+          "routeBack": [
+            "SID",
+            "LIS",
+            "PRG"
+          ],
+          "hours": 22.2,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/v4k4fu6s36"
+        },
+        {
+          "price": 12440,
+          "currency": "CZK",
+          "depart": "2027-02-22",
+          "back": "2027-03-02",
+          "airlines": [
+            "TAP Portugal"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "PRG",
+            "LIS",
+            "SID"
+          ],
+          "routeBack": [
+            "SID",
+            "LIS",
+            "PRG"
+          ],
+          "hours": 28.9,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/6qcqnyf8tc"
+        },
+        {
+          "price": 12466,
+          "currency": "CZK",
+          "depart": "2027-02-16",
+          "back": "2027-02-24",
+          "airlines": [
+            "TAP Portugal"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "PRG",
+            "LIS",
+            "SID"
+          ],
+          "routeBack": [
+            "SID",
+            "LIS",
+            "PRG"
+          ],
+          "hours": 27.8,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/6ry5rhpgsv"
+        },
+        {
+          "price": 13524,
+          "currency": "CZK",
+          "depart": "2027-01-25",
+          "back": "2027-02-02",
+          "airlines": [
+            "TAP Portugal"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "PRG",
+            "LIS",
+            "SID"
+          ],
+          "routeBack": [
+            "SID",
+            "LIS",
+            "PRG"
+          ],
+          "hours": 28.9,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/f2jy84b8xh"
+        },
+        {
+          "price": 13549,
+          "currency": "CZK",
+          "depart": "2027-02-15",
+          "back": "2027-02-24",
+          "airlines": [
+            "TAP Portugal"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "PRG",
+            "LIS",
+            "SID"
+          ],
+          "routeBack": [
+            "SID",
+            "LIS",
+            "PRG"
+          ],
+          "hours": 22.2,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/nzp82utzjc"
+        }
+      ]
+    },
+    "BRQ-HRG": {
+      "from": "BRQ",
+      "to": "HRG",
+      "nights": "7–8",
+      "query": "BRQ → HRG on 15/01/2027–28/02/2027, 1 adult, 7–8 nights [≤1 stops/sector; no self-transfer]",
+      "offers": [
+        {
+          "price": 7288,
+          "currency": "CZK",
+          "depart": "2027-02-12",
+          "back": "2027-02-20",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "BRQ",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "BRQ"
+          ],
+          "hours": 8.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/tzryswwr9y"
+        },
+        {
+          "price": 8596,
+          "currency": "CZK",
+          "depart": "2027-02-27",
+          "back": "2027-03-06",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "BRQ",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "BRQ"
+          ],
+          "hours": 8.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/jjdqd3xc3j"
+        },
+        {
+          "price": 9587,
+          "currency": "CZK",
+          "depart": "2027-02-12",
+          "back": "2027-02-19",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "BRQ",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "BRQ"
+          ],
+          "hours": 8.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/ttvmvms76b"
+        },
+        {
+          "price": 9876,
+          "currency": "CZK",
+          "depart": "2027-02-26",
+          "back": "2027-03-06",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "BRQ",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "BRQ"
+          ],
+          "hours": 8.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/2hbu2n4tks"
+        },
+        {
+          "price": 9893,
+          "currency": "CZK",
+          "depart": "2027-02-19",
+          "back": "2027-02-26",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "BRQ",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "BRQ"
+          ],
+          "hours": 8.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/qxmrn38bvm"
+        }
+      ]
+    },
+    "VIE-HRG": {
+      "from": "VIE",
+      "to": "HRG",
+      "nights": "7–8",
+      "query": "VIE → HRG on 15/01/2027–28/02/2027, 1 adult, 7–8 nights [≤1 stops/sector; no self-transfer]",
+      "offers": [
+        {
+          "price": 4132,
+          "currency": "CZK",
+          "depart": "2027-01-20",
+          "back": "2027-01-28",
+          "airlines": [
+            "Pegasus"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "VIE",
+            "SAW",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "SAW",
+            "VIE"
+          ],
+          "hours": 14.3,
+          "checkedBag": 0,
+          "cabinBag": 0,
+          "bookingUrl": "https://kiwi.com/u/4juyskkzrp"
+        },
+        {
+          "price": 4196,
+          "currency": "CZK",
+          "depart": "2027-02-28",
+          "back": "2027-03-09",
+          "airlines": [
+            "Pegasus"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "VIE",
+            "SAW",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "SAW",
+            "VIE"
+          ],
+          "hours": 14.6,
+          "checkedBag": 0,
+          "cabinBag": 0,
+          "bookingUrl": "https://kiwi.com/u/k78ff6bq6u"
+        },
+        {
+          "price": 4217,
+          "currency": "CZK",
+          "depart": "2027-02-23",
+          "back": "2027-03-04",
+          "airlines": [
+            "Pegasus"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "VIE",
+            "SAW",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "SAW",
+            "VIE"
+          ],
+          "hours": 13.8,
+          "checkedBag": 0,
+          "cabinBag": 0,
+          "bookingUrl": "https://kiwi.com/u/fy5kphwcfg"
+        },
+        {
+          "price": 4217,
+          "currency": "CZK",
+          "depart": "2027-02-28",
+          "back": "2027-03-08",
+          "airlines": [
+            "Pegasus"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 1,
+          "routeOut": [
+            "VIE",
+            "SAW",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "SAW",
+            "VIE"
+          ],
+          "hours": 15.1,
+          "checkedBag": 0,
+          "cabinBag": 0,
+          "bookingUrl": "https://kiwi.com/u/d4y3jbbj2v"
+        },
+        {
+          "price": 4737,
+          "currency": "CZK",
+          "depart": "2027-01-21",
+          "back": "2027-01-30",
+          "airlines": [
+            "Pegasus",
+            "Corendon Airlines Europe"
+          ],
+          "stopsOut": 1,
+          "stopsBack": 0,
+          "routeOut": [
+            "VIE",
+            "SAW",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "VIE"
+          ],
+          "hours": 13.4,
+          "checkedBag": 0,
+          "cabinBag": 0,
+          "bookingUrl": "https://kiwi.com/u/n2ucw2xupq"
+        }
+      ]
+    },
+    "PRG-RMF": {
+      "from": "PRG",
+      "to": "RMF",
+      "nights": "7–8",
+      "query": "PRG → RMF on 15/01/2027–28/02/2027, 1 adult, 7–8 nights [≤0 stops/sector]",
+      "offers": [
+        {
+          "price": 5252,
+          "currency": "CZK",
+          "depart": "2027-01-17",
+          "back": "2027-01-24",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "PRG"
+          ],
+          "hours": 9.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/fk47vbqs74"
+        },
+        {
+          "price": 5259,
+          "currency": "CZK",
+          "depart": "2027-01-23",
+          "back": "2027-01-31",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "PRG"
+          ],
+          "hours": 9.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/wg2dvzv7kq"
+        },
+        {
+          "price": 5259,
+          "currency": "CZK",
+          "depart": "2027-01-16",
+          "back": "2027-01-24",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "PRG"
+          ],
+          "hours": 9.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/xwzqjtf2x9"
+        },
+        {
+          "price": 5259,
+          "currency": "CZK",
+          "depart": "2027-01-16",
+          "back": "2027-01-23",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "PRG"
+          ],
+          "hours": 9.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/n7hbsysjpj"
+        },
+        {
+          "price": 5259,
+          "currency": "CZK",
+          "depart": "2027-01-21",
+          "back": "2027-01-28",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "RMF"
+          ],
+          "routeBack": [
+            "RMF",
+            "PRG"
+          ],
+          "hours": 9.3,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/nfsptduvfd"
+        }
+      ]
+    },
+    "PRG-HRG": {
+      "from": "PRG",
+      "to": "HRG",
+      "nights": "7–8",
+      "query": "PRG → HRG on 15/01/2027–28/02/2027, 1 adult, 7–8 nights [≤0 stops/sector]",
+      "offers": [
+        {
+          "price": 4845,
+          "currency": "CZK",
+          "depart": "2027-01-26",
+          "back": "2027-02-02",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "PRG"
+          ],
+          "hours": 9.1,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/gt39f4ypdd"
+        },
+        {
+          "price": 4861,
+          "currency": "CZK",
+          "depart": "2027-01-24",
+          "back": "2027-02-01",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "PRG"
+          ],
+          "hours": 9,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/sgvxnc2xmt"
+        },
+        {
+          "price": 4861,
+          "currency": "CZK",
+          "depart": "2027-01-31",
+          "back": "2027-02-08",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "PRG"
+          ],
+          "hours": 9,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/2ck3v2ykgn"
+        },
+        {
+          "price": 4861,
+          "currency": "CZK",
+          "depart": "2027-01-19",
+          "back": "2027-01-26",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "PRG"
+          ],
+          "hours": 9.1,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/52xkmjjg74"
+        },
+        {
+          "price": 4861,
+          "currency": "CZK",
+          "depart": "2027-01-17",
+          "back": "2027-01-24",
+          "airlines": [
+            "Smartwings"
+          ],
+          "stopsOut": 0,
+          "stopsBack": 0,
+          "routeOut": [
+            "PRG",
+            "HRG"
+          ],
+          "routeBack": [
+            "HRG",
+            "PRG"
+          ],
+          "hours": 9.1,
+          "checkedBag": 0,
+          "cabinBag": 1,
+          "bookingUrl": "https://kiwi.com/u/kpqyvqhmd6"
+        }
+      ]
+    }
+  }
+}

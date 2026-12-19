@@ -1,0 +1,6 @@
+.list { display: grid; gap: 14px; margin-top: 22px; padding: 0; list-style: none; }
+.card { border: 1px solid var(--hair); border-radius: 12px; padding: 18px 20px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.from { font-family: var(--serif); font-size: 26px; }
+.price { font-size: 24px; font-weight: 600; }
+.meta { margin-top: 8px; font-size: 16px; color: var(--mist); }
