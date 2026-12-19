@@ -1,6 +1,6 @@
 {
- "verifiedAt": "2026-12-19T17:40:00Z",
- "source": "Booking.com (konektor), cena za 2 dospělé, 1 pokoj, filtr all inclusive, včetně poplatků a daní",
+ "verifiedAt": "2026-12-19T17:55:00Z",
+ "source": "Booking.com (konektor), 2 dospělí, 1 pokoj, filtr all inclusive, cena za celý pobyt včetně poplatků a daní",
  "destination": "RMF",
  "checkin": "2027-01-17",
  "checkout": "2027-01-24",
@@ -17,22 +17,31 @@
    "url": "https://www.booking.com/hotel/eg/sentido-oriental-dream-resort.html?checkin=2027-01-17&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=CZK"
   },
   {
-   "name": "Three Corners Equinox Beach Resort",
-   "area": "Abu Dabab",
-   "stars": 4,
+   "name": "Novotel Marsa Alam Beach Resort",
+   "area": "Quseir",
+   "stars": 5,
    "score": 8.6,
-   "reviews": 241,
-   "price": 16645,
-   "url": "https://www.booking.com/hotel/eg/the-three-corners-equinox-beach-resort.html?checkin=2027-01-17&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=CZK"
+   "reviews": 467,
+   "price": 19437,
+   "url": "https://www.booking.com/hotel/eg/novotel-marsa-alam.html?checkin=2027-01-17&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=CZK"
   },
   {
-   "name": "Amarina Jannah Resort & Aqua Park",
-   "area": "Coraya Bay",
+   "name": "Gemma Resort",
+   "area": "Dorry Bay",
    "stars": 5,
-   "score": 8.8,
-   "reviews": 1183,
-   "price": 18982,
-   "url": "https://www.booking.com/hotel/eg/amarina-jannah-resort-amp-aqua-park.html?checkin=2027-01-17&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=CZK"
+   "score": 9.9,
+   "reviews": 2194,
+   "price": 20676,
+   "url": "https://www.booking.com/hotel/eg/gemma-beach-resort.html?checkin=2027-01-17&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=CZK"
+  },
+  {
+   "name": "Three Corners Fayrouz Plaza Beach Resort",
+   "area": "Port Ghalib",
+   "stars": 5,
+   "score": 9.1,
+   "reviews": 449,
+   "price": 22486,
+   "url": "https://www.booking.com/hotel/eg/the-three-corners-fayrouz-plaza-beach-resort.html?checkin=2027-01-17&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=CZK"
   }
  ]
 }

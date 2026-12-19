@@ -124,7 +124,7 @@ export default function StigPage() {
                     Letenky cca {czk.format(flights)} Kč + hotel {czk.format(h.price)} Kč (all inclusive, 7 nocí, 2 dospělí, včetně poplatků a daní)
                   </p>
                   <p className={s.meta}>
-                    {h.stars}★ · {h.area} · hodnocení hostů {String(h.score).replace(".", ",")} ({czk.format(h.reviews)} hodnocení)
+                    {h.stars}★ · {h.area} · hodnocení hostů {h.score.toFixed(1).replace(".", ",")} ({czk.format(h.reviews)} hodnocení)
                   </p>
                   <a className="link" href={h.url} target="_blank" rel="noopener noreferrer nofollow">
                     Zobrazit hotel na Booking.com
