@@ -26,8 +26,6 @@ const DESTINATIONS: { code: string; name: string; note: string }[] = [
   { code: "SID", name: "Sal, Kapverdy", note: "Ostrov Sal na Kapverdách, u kterého je zátoka Shark Bay. Přímý let z Česka jsme nenašli." },
 ];
 
-export const revalidate = 3600;
-
 const czk = new Intl.NumberFormat("cs-CZ");
 const day = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString("cs-CZ", { day: "numeric", month: "numeric", timeZone: "UTC" });
 
@@ -38,8 +36,6 @@ function stopsText(n: number) {
 export default function StigPage() {
   const routes = prices.routes as unknown as Record<string, Route>;
   const verified = new Date(prices.verifiedAt);
-  const ageHours = Math.floor((Date.now() - verified.getTime()) / 3600000);
-  const stale = ageHours >= 48;
   const verifiedText = verified.toLocaleString("cs-CZ", { dateStyle: "long", timeStyle: "short", timeZone: "Europe/Prague" });
 
   return (
@@ -49,12 +45,6 @@ export default function StigPage() {
       <p className="app-lead">
         Nezávislý přehled skutečných cen letenek k moři. Ukazujeme jen nabídky, které jsme ověřili, s časem ověření a
         s tím, co v ceně opravdu je. Bez smyšlených slev.
-      </p>
-
-      <p className={s.notice}>
-        Ceny jsou orientační a platí v čase ověření. Při rezervaci se mohou změnit a konečná cena závisí na zavazadlech, poplatcích a podmínkách
-        poskytovatele.
-        {stale ? ` Data jsou stará ${Math.floor(ageHours / 24)} dní a nemusí odpovídat dnešním cenám.` : ""}
       </p>
 
       {DESTINATIONS.map((d) => {

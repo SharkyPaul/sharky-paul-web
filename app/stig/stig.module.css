@@ -4,4 +4,3 @@
 .from { font-family: var(--serif); font-size: 26px; }
 .price { font-size: 24px; font-weight: 600; }
 .meta { margin-top: 8px; font-size: 16px; color: var(--mist); }
-.notice { margin-top: 22px; padding: 14px 18px; border-left: 3px solid var(--sand); font-size: 16px; color: var(--mist); }
