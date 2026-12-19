@@ -21,9 +21,9 @@ type Route = { from: string; to: string; nights: string; offers: Offer[] };
 
 const ORIGIN_NAMES: Record<string, string> = { PRG: "Praha", BRQ: "Brno", VIE: "Vídeň" };
 const DESTINATIONS: { code: string; name: string; note: string }[] = [
-  { code: "RMF", name: "Marsa Alam, Egypt", note: "Nejlepší potápění a šnorchlování v Egyptě, přímý let z Prahy." },
-  { code: "HRG", name: "Hurghada, Egypt", note: "Nejvíc přímých letů a nejnižší ceny." },
-  { code: "SID", name: "Sal, Kapverdy", note: "Žraločí zátoka Shark Bay. Z ČR bez přímého letu." },
+  { code: "RMF", name: "Marsa Alam, Egypt", note: "Potápěčské letovisko na jihu egyptského pobřeží Rudého moře." },
+  { code: "HRG", name: "Hurghada, Egypt", note: "Egyptské letovisko u Rudého moře." },
+  { code: "SID", name: "Sal, Kapverdy", note: "Ostrov Sal na Kapverdách, u kterého je zátoka Shark Bay. Přímý let z Česka jsme nenašli." },
 ];
 
 const czk = new Intl.NumberFormat("cs-CZ");
