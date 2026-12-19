@@ -1,5 +1,6 @@
 import Link from "next/link";
 import prices from "@/content/stig-prices.json";
+import hotels from "@/content/stig-hotels.json";
 import s from "./stig.module.css";
 
 type Offer = {
@@ -28,6 +29,10 @@ const DESTINATIONS: { code: string; name: string; note: string }[] = [
 
 export const revalidate = 3600;
 
+function hoursSince(d: Date) {
+  return Math.floor((Date.now() - d.getTime()) / 3600000);
+}
+
 const czk = new Intl.NumberFormat("cs-CZ");
 const day = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString("cs-CZ", { day: "numeric", month: "numeric", timeZone: "UTC" });
 
@@ -38,7 +43,7 @@ function stopsText(n: number) {
 export default function StigPage() {
   const routes = prices.routes as unknown as Record<string, Route>;
   const verified = new Date(prices.verifiedAt);
-  const ageHours = Math.floor((Date.now() - verified.getTime()) / 3600000);
+  const ageHours = hoursSince(verified);
   const stale = ageHours >= 48;
   const verifiedText = verified.toLocaleString("cs-CZ", { dateStyle: "long", timeStyle: "short", timeZone: "Europe/Prague" });
 
@@ -96,6 +101,41 @@ export default function StigPage() {
           </section>
         );
       })}
+
+      {(() => {
+        const f = (routes["PRG-RMF"]?.offers ?? [])[0];
+        if (!f || f.depart !== hotels.checkin || f.back !== hotels.checkout) return null;
+        const flights = f.price * hotels.adults;
+        return (
+          <section className="app-block">
+            <h2>Balíček: Praha – Marsa Alam, 2 osoby</h2>
+            <p>
+              Letenka Praha–Marsa Alam ({day(f.depart)}–{day(f.back!)}, {f.airlines.join(", ")}, {stopsText(0)}) a hotel all inclusive na stejné
+              termíny. Letenky jsou vypočtené jako dvojnásobek ceny za osobu, cena pro dvě osoby u poskytovatele se může lišit.
+            </p>
+            <ul className={s.list}>
+              {hotels.hotels.map((h) => (
+                <li key={h.name} className={s.card}>
+                  <div className={s.head}>
+                    <span className={s.from}>{h.name}</span>
+                    <span className={s.price}>cca {czk.format(flights + h.price)} Kč</span>
+                  </div>
+                  <p className={s.meta}>
+                    Letenky cca {czk.format(flights)} Kč + hotel {czk.format(h.price)} Kč (all inclusive, 7 nocí, 2 dospělí, včetně poplatků a daní)
+                  </p>
+                  <p className={s.meta}>
+                    {h.stars}★ · {h.area} · hodnocení hostů {String(h.score).replace(".", ",")} ({czk.format(h.reviews)} hodnocení)
+                  </p>
+                  <a className="link" href={h.url} target="_blank" rel="noopener noreferrer nofollow">
+                    Zobrazit hotel na Booking.com
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p>Doprava z letiště do hotelu v ceně není zahrnuta. Čas ověření hotelů: {new Date(hotels.verifiedAt).toLocaleString("cs-CZ", { dateStyle: "long", timeStyle: "short", timeZone: "Europe/Prague" })}.</p>
+          </section>
+        );
+      })()}
 
       <section className="app-block">
         <h2>Jak to čteme</h2>
