@@ -169,9 +169,15 @@ const csRaw: HomeContent = {
     shareText: "Příručka zdarma: Jak se chovat bezpečně v přítomnosti žraloků 🦈",
     reads: [
       {
+        href: "/prvni-pomoc-kousnuti-zralokem",
+        title: "Kousnutí žralokem: první pomoc",
+        text: "Tlak na ránu, škrtidlo, teplo, nemocnice. 8 kroků podle DAN a nových pokynů z roku 2025. Novinka.",
+        go: "Číst článek",
+      },
+      {
         href: "/zraloci-v-rudem-mori",
         title: "Žraloci v Rudém moři: 8 druhů",
-        text: "Dlouhoploutví na Elphinstone, kladivouni na Daedalu, liškouni na vzdálených útesech. Kde, kdy a jak se k nim chovat. Novinka.",
+        text: "Dlouhoploutví na Elphinstone, kladivouni na Daedalu, liškouni na vzdálených útesech. Kde, kdy a jak se k nim chovat.",
         go: "Číst článek",
       },
       {
@@ -434,9 +440,15 @@ export const en: HomeContent = {
     shareText: "Free shark safety guide 🦈",
     reads: [
       {
+        href: "/en/shark-bite-first-aid",
+        title: "Shark bite first aid: 8 steps",
+        text: "Pressure, tourniquet, warmth, hospital. Based on DAN and the 2025 guidelines. New.",
+        go: "Read the article",
+      },
+      {
         href: "/en/red-sea-sharks",
         title: "Sharks of the Red Sea: 8 species",
-        text: "Oceanic whitetips at Elphinstone, hammerheads at Daedalus, threshers on offshore reefs. Where, when and how to behave. New.",
+        text: "Oceanic whitetips at Elphinstone, hammerheads at Daedalus, threshers on offshore reefs. Where, when and how to behave.",
         go: "Read the article",
       },
       {

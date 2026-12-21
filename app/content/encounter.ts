@@ -85,7 +85,7 @@ export const encounterCs: StepContent = {
     },
     {
       q: "Co dělat, když někoho žralok kousne?",
-      a: "Dostaň zraněného z vody, okamžitě volej záchrannou službu (v EU 112) a silným přímým tlakem zastav krvácení. Podrobné první kroky najdeš v příručce Prevence.",
+      a: "Dostaň zraněného z vody, okamžitě volej záchrannou službu (v EU 112) a silným přímým tlakem zastav krvácení. Celý postup je v článku Kousnutí žralokem: první pomoc v 8 krocích.",
     },
   ],
   guideTitle: "Celá příručka Prevence zdarma",
@@ -94,6 +94,7 @@ export const encounterCs: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Přečti si také",
   related: [
+    { label: "Kousnutí žralokem: první pomoc v 8 krocích", url: "/prvni-pomoc-kousnuti-zralokem" },
     { label: "Grónský žralok: nejdéle žijící obratlovec na Zemi", url: "/gronsky-zralok" },
     { label: "Žralok megalodon: žije ještě? Fakta a mýty", url: "/zralok-megalodon" },
     { label: "9 mýtů o žralocích, kterým lidé věří", url: "/myty-o-zralocich" },
@@ -219,6 +220,7 @@ export const encounterEn: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Also read",
   related: [
+    { label: "Shark bite first aid: 8 steps", url: "/en/shark-bite-first-aid" },
     { label: "Greenland shark: the longest-living vertebrate on Earth", url: "/en/greenland-shark" },
     { label: "Megalodon: is it still alive? Facts and myths", url: "/en/megalodon-shark" },
     { label: "9 shark myths people still believe", url: "/en/shark-myths" },

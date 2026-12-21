@@ -100,6 +100,7 @@ export const sharksEgyptCs: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Přečti si také",
   related: [
+    { label: "Kousnutí žralokem: první pomoc v 8 krocích", url: "/prvni-pomoc-kousnuti-zralokem" },
     { label: "Žraloci v Rudém moři: 8 druhů, které můžeš potkat", url: "/zraloci-v-rudem-mori" },
     { label: "Šnorchlování v Rudém moři bezpečně: 9 pravidel", url: "/snorchlovani-rude-more" },
     { label: "Co dělat, když potkáš žraloka – krok za krokem", url: "/co-delat-kdyz-potkas-zraloka" },

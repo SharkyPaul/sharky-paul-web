@@ -107,6 +107,7 @@ export const egyptCs: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Přečti si také",
   related: [
+    { label: "Kousnutí žralokem: první pomoc v 8 krocích", url: "/prvni-pomoc-kousnuti-zralokem" },
     { label: "Šnorchlování v Rudém moři bezpečně: 9 pravidel", url: "/snorchlovani-rude-more" },
     { label: "Žraloci v Rudém moři: 8 druhů, které můžeš potkat", url: "/zraloci-v-rudem-mori" },
     { label: "Žraloci v Egyptě – jak velké je riziko a jak se chovat", url: "/zraloci-v-egypte" },
@@ -206,6 +207,7 @@ export const egyptEn: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Also read",
   related: [
+    { label: "Shark bite first aid: 8 steps", url: "/en/shark-bite-first-aid" },
     { label: "Safe snorkeling in the Red Sea: 9 rules", url: "/en/red-sea-snorkeling-safety" },
     { label: "Sharks of the Red Sea: 8 species you may meet", url: "/en/red-sea-sharks" },
     { label: "Megalodon: is it still alive? Facts and myths", url: "/en/megalodon-shark" },

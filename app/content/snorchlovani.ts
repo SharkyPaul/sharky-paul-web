@@ -121,6 +121,7 @@ export const snorchlovaniCs: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Přečti si také",
   related: [
+    { label: "Kousnutí žralokem: první pomoc v 8 krocích", url: "/prvni-pomoc-kousnuti-zralokem" },
     { label: "Šnorchlování v Egyptě: co si zabalit (checklist zdarma)", url: "/egypt" },
     { label: "Na co v Egyptě šlapeš – 7 nebezpečných zvířat u pláže", url: "/nebezpecna-morska-zvirata-egypt" },
     { label: "Žraloci v Rudém moři: 8 druhů, které můžeš potkat", url: "/zraloci-v-rudem-mori" },
@@ -228,6 +229,7 @@ export const snorchlovaniEn: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Also read",
   related: [
+    { label: "Shark bite first aid: 8 steps", url: "/en/shark-bite-first-aid" },
     { label: "Dangerous marine animals on Egypt's beaches – what you step on", url: "/en/dangerous-marine-animals-egypt" },
     { label: "What to do if you see a shark – step by step", url: "/en/what-to-do-if-you-see-a-shark" },
     { label: "Sharks of the Red Sea: 8 species you may meet", url: "/en/red-sea-sharks" },

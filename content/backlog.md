@@ -14,7 +14,7 @@
 - [x] Žraloci v Rudém moři: které druhy můžeš potkat / Sharks of the Red Sea: species you may meet — /zraloci-v-rudem-mori, /en/red-sea-sharks (14. 12.)
 - [x] Proč oceán potřebuje žraloky / Why the ocean needs sharks — /proc-ocean-potrebuje-zraloky, /en/why-the-ocean-needs-sharks (1. 12.)
 - [x] Odpuzovače žraloků: co funguje a co ne — /odpuzovace-zraloku (CZ 28. 11.), /en/shark-repellents (EN 29. 11.) / Shark repellents: what works and what doesn't
-- [ ] První kroky po kousnutí žralokem / First steps after a shark bite
+- [x] První kroky po kousnutí žralokem / First steps after a shark bite — /prvni-pomoc-kousnuti-zralokem, /en/shark-bite-first-aid (21. 12.)
 - [ ] Respect the Locals: etika potápění a cestování / Respect the Locals: diving and travel ethics
 - [ ] Potápění v Egyptě pro začátečníky / Diving in Egypt for beginners
 - [ ] Kontrolní seznam před ponorem / Pre-dive checklist
