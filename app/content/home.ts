@@ -28,6 +28,8 @@ export type HomeContent = {
   exp: {
     title: string;
     paras: string[];
+    partnerLabel: string;
+    partnerLogoAlt: string;
     partnerTitle: string;
     partnerText: string;
     partnerLink: string;
@@ -145,9 +147,11 @@ const csRaw: HomeContent = {
       "Žádná masová turistika. Na expedice beru malé skupiny lidí, kterým na moři záleží stejně jako mně.",
       "Ukážu ti moře svýma očima: kde hledat želvy a dugongy, jak se chovat u útesu a co dělat, když potkáš žraloka.",
     ],
+    partnerLabel: "Náš partner pro expedice v Rudém moři",
+    partnerLogoAlt: "Logo DiveZen Retreats",
     partnerTitle: "DiveZen Retreats a Hamada",
     partnerText:
-      "Expedice v Rudém moři pořádám s DiveZen Retreats a PADI instruktorem Hamadou. Týden na jachtě u útesu Sataya, kde se dá plavat s divokými delfíny. U Hamady jsem dělal i kurz PADI Advanced Open Water.",
+      "Partnerem našich expedic v Rudém moři je DiveZen Retreats, společnost, kterou spoluzaložil PADI instruktor Hamada. Týden na jachtě u útesu Sataya, kde se dá plavat s divokými delfíny. U Hamady jsem dělal i kurz PADI Advanced Open Water.",
     partnerLink: "divezenretreats.com",
     imgAlt: "Sharky Paul pod vodou se dvěma želvami na písčitém dně",
     caption: "Karety obrovské u Abu Dabbab, Rudé moře",
@@ -416,9 +420,11 @@ export const en: HomeContent = {
       "No mass tourism. I take small groups of people who care about the sea as much as I do.",
       "I’ll show you the sea through my eyes: where to look for turtles and dugongs, how to behave on the reef and what to do if you meet a shark.",
     ],
+    partnerLabel: "Our partner for Red Sea expeditions",
+    partnerLogoAlt: "DiveZen Retreats logo",
     partnerTitle: "DiveZen Retreats and Hamada",
     partnerText:
-      "My Red Sea expeditions run with DiveZen Retreats and PADI instructor Hamada. A week on a yacht at Sataya Reef, where you can swim with wild dolphins. Hamada was also my instructor for PADI Advanced Open Water.",
+      "Our partner for Red Sea expeditions is DiveZen Retreats, a company co-founded by PADI instructor Hamada. A week on a yacht at Sataya Reef, where you can swim with wild dolphins. Hamada was also my instructor for PADI Advanced Open Water.",
     partnerLink: "divezenretreats.com",
     imgAlt: "Sharky Paul underwater with two turtles on a sandy seabed",
     caption: "Green turtles at Abu Dabbab, Red Sea",

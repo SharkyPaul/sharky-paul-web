@@ -213,6 +213,10 @@ export default function HomePage({ c }: { c: HomeContent }) {
                   ))}
                 </div>
                 <div className="partner">
+                  <p className="partner-label">{c.exp.partnerLabel}</p>
+                  <a className="partner-logo" href="https://divezenretreats.com" target="_blank" rel="noopener noreferrer" aria-label={c.exp.partnerLogoAlt}>
+                    <img src="/images/partners/divezen-retreats.webp" alt={c.exp.partnerLogoAlt} width={900} height={246} loading="lazy" />
+                  </a>
                   <h3>{c.exp.partnerTitle}</h3>
                   <p>{c.exp.partnerText}</p>
                   <a className="link" href="https://divezenretreats.com" target="_blank" rel="noopener noreferrer">

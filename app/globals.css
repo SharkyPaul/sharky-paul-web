@@ -424,6 +424,9 @@ h1,h2,h3{font-weight:500;}
 .exp-fig img{display:block;width:100%;height:auto;aspect-ratio:1074/670;object-fit:cover;border-radius:2px;}
 .exp-fig figcaption{margin-top:12px;}
 .partner{margin-top:36px;padding-top:26px;border-top:1px solid var(--hair);}
+.partner-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9fb6ba;margin:0 0 14px;}
+.partner-logo{display:inline-flex;align-items:center;background:#fff;border-radius:12px;padding:10px 16px;margin-bottom:18px;}
+.partner-logo img{display:block;height:auto;width:100%;max-width:300px;}
 .partner h3{font-family:var(--serif);font-size:32px;line-height:1.1;}
 .partner p{margin-top:12px;color:#d5e1e3;}
 .partner .link{display:inline-block;margin-top:16px;}
