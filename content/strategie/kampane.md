@@ -67,7 +67,7 @@ Publikum je citlivé na reklamu. Na obálce videa ani v textu na obrazovce nepsa
 
 ## Kampaň 3 – „I Am Africa“ (hudba, dosah a kurátoři)
 
-- YouTube klip: https://youtu.be/vUb39mll-BE · Short: https://youtube.com/shorts/FHiXHeOfxDk (zveřejněno 8. 12.)
+- YouTube klip: https://youtu.be/zOxHobxVdp0 (kanál Sharky Paul Music, od 26. 12.) · Short: https://youtube.com/shorts/FHiXHeOfxDk (zveřejněno 8. 12.)
 - TikTok a Instagram: Short 9:16 ve Stažených (I_Am_Africa_Short_9x16.mp4). Na TikToku hudbu přes knihovnu, až tam skladba bude.
 - **Popisek (CZ):** I Am Africa 🌍 Afrika na souši i pod hladinou. Celý klip na YouTube (odkaz v biu) 🦈 #IAmAfrica #AfroHouse #SharkyPaul #Afrika #RespectTheLocals
 - Po vydání na Spotify (do ~15. 12.): odkaz do popisu YouTube a na web, e-mail kurátorům (Afro House United, Mr Afro Deep, AFU) se Spotify odkazem i klipem.
