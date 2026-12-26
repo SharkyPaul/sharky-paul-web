@@ -38,3 +38,22 @@ Pravidla: nahrát originál bez vodoznaku TikToku, pod video vlastní hudbu (Afr
 - **Tagy:** grónský žralok, Greenland shark, nejstarší zvíře, žraloci, Giganti oceánu
 
 Zdroje: Boessenecker R. W. a kol. (2019), The Early Pliocene extinction of the mega-toothed shark Otodus megalodon, PeerJ 7:e6088 · Nielsen J. a kol. (2016), Eye lens radiocarbon reveals centuries of longevity in the Greenland shark, Science 353:702–704.
+
+## Naplánováno na @SharkyPaulOfficial (26. 12. 2026, ověřeno ve Studiu)
+
+Každý den v 18:00. Kontrola autorských práv u všech bez problému. Nenahrávat znovu.
+
+| Datum | Video | Odkaz | Úprava |
+|---|---|---|---|
+| 27. 12. | Stonefish (odranec) | https://youtube.com/shorts/_gbJxg7rs-M | vystřižen cizí záběr |
+| 28. 12. | Zpětný proud | https://youtube.com/shorts/usFxzMFjLc8 | záběry pláže nahrazené vlastními a z Pexels |
+| 29. 12. | Perutýn | https://youtube.com/shorts/EX9jmUwp1TQ | vystřiženy cizí záběry |
+| 30. 12. | Homolice | https://youtube.com/shorts/1yrdUxitP2o | beze změny |
+| 31. 12. | Longimanus u Elphinstone | https://youtube.com/shorts/qT9jFnGEAuE | beze změny |
+| 1. 1. | Fugu | https://youtube.com/shorts/ZOzPkfclGJo | vystřižen cizí záběr a nepřesná věta |
+| 2. 1. | Chobotnice kroužkovaná | https://youtube.com/shorts/PQxEZ_O29Ko | vystřižen cizí záběr |
+| 3. 1. | Příručka zdarma | https://youtube.com/shorts/-EGSNqhNaGk | beze změny |
+
+Na kanálu už byly: agresivní ryba, žraloci v Česku, žralok grónský, Titanic, Anne Bonny, Černovous, USS Indianapolis, Deep Blue.
+
+Vynecháno: „ségra Dory“ (obrázky Disney a Blesk) a „žraloci změnili teritorium“ (cizí zpravodajské záběry, nedoložená tvrzení).
