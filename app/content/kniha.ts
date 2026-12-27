@@ -86,6 +86,7 @@ export const knihaCs: StepContent = {
   relatedTitle: "Zdarma",
   related: [
     { label: "Tahák první pomoci u moře (PDF zdarma)", url: "/tahak" },
+    { label: "Co dělat, když potkáš žraloka (příručka zdarma)", url: "/prirucka" },
     { label: "Šnorchlování v Egyptě: checklist", url: "/egypt" },
     { label: "Nebezpečná mořská zvířata v Egyptě", url: "/nebezpecna-morska-zvirata-egypt" },
   ],
