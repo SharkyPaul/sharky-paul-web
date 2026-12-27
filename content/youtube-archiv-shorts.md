@@ -95,13 +95,34 @@ Záloha všech videí bez vodoznaku: PC, složka Stažené soubory/TikTok-zaloha
 | 3. 2. | Medúza, Filipíny | https://youtube.com/shorts/6imXS_XC5e0 | 314518 |
 | 4. 2. | Žraloci v Řecku | https://youtube.com/shorts/EMc9F_o7rgg | 745110 |
 | 5. 2. | Anakonda najde i ve tmě | https://youtube.com/shorts/aJgpSlApRYE | 658262 |
-| 6. 2. | Kosatky Port a Starboard | DOPLNIT | 556119 |
-| 7. 2. | Kdyby megalodon žil (AI) | https://youtube.com/shorts/BmsQEat2-w | 325334 |
+| 6. 2. | Kosatky Port a Starboard | https://youtube.com/shorts/9PrV1tZzBlg | 556119 |
+| 7. 2. | Kdyby megalodon žil (AI) | https://youtube.com/shorts/BrnsQEat2-w | 325334 |
 | 8. 2. | Média a žraloci v Egyptě | https://youtube.com/shorts/aQavqUJqgKw | 941142 |
 | 9. 2. | E-book, první minuty | https://youtube.com/shorts/fZqoqm3Ao98 | 801494 |
-| 10. 2. | Vibrio, masožravá bakterie | DOPLNIT | 624407 |
+| 10. 2. | Vibrio, masožravá bakterie | https://youtube.com/shorts/yHeppJFsoCQ | 624407 |
 | 11. 2. | Útok v Izraeli (3:26) | https://youtu.be/bHicOpgXOxk | 342978 |
 | 12. 2. | Boty do vody | https://youtube.com/shorts/f3vzTEQaicc | 994902 |
 | 13. 2. | Dugong | https://youtube.com/shorts/4j88MLrxVQ4 | 096470 |
 | 14. 2. | Vzteklina z dovolené (3:05) | https://youtu.be/X-ZDXTvqkFk | 097622 |
 | 15. 2. | Nejnebezpečnější pláže (5:03) | https://youtu.be/7TrtoHZ7bPg | 898198 |
+| 16. 2. | Krev v masce, můj příběh | https://youtube.com/shorts/NjHP9D2-kRY | 162774 |
+| 17. 2. | Hoist the Sails, hudba | https://youtube.com/shorts/idgQI_VzwQA | 381206 |
+| 18. 2. | Žraloci v Chorvatsku a Itálii (10:15) | https://youtu.be/bgUEZJzlw_Y | 109782 |
+| 19. 2. | Odpovědi na dotazy (14:22) | https://youtu.be/OufhzuQYSe0 | 323606 |
+| 20. 2. | Egypt a žraloci, jak se chovat (14:02) | https://youtu.be/fZ2NggDse7M | 896662 |
+| 21. 2. | Šnorchlování v Egyptě bez průšvihu (9:29) | https://youtu.be/bGFOOePO5pw | 362966 |
+| 22. 2. | Útoky žraloků v Evropě | https://youtube.com/shorts/-jA4yrZ4Al0 | 067926 |
+| 23. 2. | Co vozím v autě, první pomoc | https://youtube.com/shorts/LD6X0WlsyI0 | 072451 |
+| 24. 2. | Plavu mezi žraloky citronovými | https://youtu.be/EPWgxYbiKYM | 739778 |
+| 25. 2. | Potápění na Kapverdách (6:01) | https://youtu.be/p2Vqeac3WPo | 001174 |
+| 26. 2. | Shark Bay, čtyři minuty (3:51) | https://youtu.be/Gl_zg8yjkl4 | 050518 |
+
+Ověřeno ve Studiu 27. 12. 2026: 54 videí, každý den od 4. 1. do 26. 2. v 18:00.
+
+U čtyř videí byl odstraněn vypálený vodoznak TikToku (745110, 898198, 096470, 658262) a u 624407 značka CapCut.
+
+Odranec (7. 1.) má nárok Content ID na obraz. Podle YouTube nemá vliv na zobrazení ani na kanál.
+
+Nenahráno, jen v záloze na PC: 424406 (Tunisko, vložený klip s vodoznakem jiného autora), 245014 (hantavirus, zdravotní téma mimo značku), krátké upoutávky 353430, 180246, 370390, 631702, 114626 a krátké klipy 008278, 922657, 290401, 864352.
+
+Chybí v záloze: 7635307225422089494 („Příroda si jednou sedla…“), TikTok ho má jen pro autora.
