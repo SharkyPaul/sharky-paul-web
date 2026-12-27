@@ -26,3 +26,21 @@ jeho frekvenci postování.
 
 ## Test
 5 dílů série, po 7 dnech porovnat s naším obvyklým videem (zhlédnutí, uložení, sdílení).
+
+## O čem mluví (doplněno 27. 12., z titulků a popisků; jeho tvrzení, neověřeno)
+Algoritmus: lajky jsou nejméně podstatné. Video jde ve vlnách 100 → 1 000 → 10 000 → 100 000+, každá
+rozhoduje o další. Hodnotit až po týdnu, ne po 24 h. Hook = první 3 s, průměr přes 2,5 s je nad průměrem.
+Rozhoduje hlavně, jestli video lidé přeposílají.
+Carousely: z vlastních sledujících vidí reel jen asi 20–30 %; carousel je zasáhne lépe. Hudba pomáhá,
+mezi fotky lze dát i mluvené video.
+Tohle nedělej: 1) nedržet mikrofon v ruce, připnout na triko; 2) sebe v záběru níž (mřížka), nahoře místo
+na hák; 3) titulky ne úplně dole pod popiskem, ale pod bradou.
+Popisky: když není co dát, znovu zveřejnit starý úspěšný obsah; světlo je důležitější než telefon; čistit
+čočky. Prodej: „napiš do komentáře WORKSHOP/HEROHERO“.
+Nepřečteno: video „Jak jsem získal 200 tis.“ (bez titulků).
+
+### Pro nás
+- Videa, která se posílají dál („pošli tomu, s kým jedeš k moři“).
+- Výzva „napiš KNIHA“ a odkaz na e-book.
+- Carousely z vlastních fotek (správný druh).
+- Znovu využít nejúspěšnější starší videa.
