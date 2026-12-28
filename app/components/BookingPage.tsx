@@ -37,7 +37,7 @@ export default function BookingPage({ c }: { c: BookingContent }) {
     name: "Sharky Paul",
     url: "https://www.sharkypaul.com",
     jobTitle: ["DJ", "Diver", "Content creator"],
-    sameAs: [IG, "https://www.tiktok.com/@sharkypaul.real", "https://www.youtube.com/@SharkyPaulOfficial", SPOTIFY],
+    sameAs: [IG, "https://www.facebook.com/profile.php?id=61598163351403", "https://www.tiktok.com/@sharkypaul.real", "https://www.youtube.com/@SharkyPaulOfficial", SPOTIFY],
     ...(c.email ? { email: `mailto:${c.email}` } : {}),
   };
 

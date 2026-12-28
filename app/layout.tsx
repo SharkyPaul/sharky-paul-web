@@ -117,6 +117,7 @@ const jsonLd = {
       description: DESC,
       sameAs: [
         "https://www.instagram.com/sharkypaul.real",
+        "https://www.facebook.com/profile.php?id=61598163351403",
         "https://www.tiktok.com/@sharkypaul.real",
         "https://www.youtube.com/@SharkyPaulOfficial",
         "https://open.spotify.com/artist/2GHTzhhq2NyBqjfnpyXTme",
@@ -133,6 +134,7 @@ const jsonLd = {
       slogan: "Respect the Locals",
       sameAs: [
         "https://www.instagram.com/sharkypaul.real",
+        "https://www.facebook.com/profile.php?id=61598163351403",
         "https://www.tiktok.com/@sharkypaul.real",
         "https://www.youtube.com/@SharkyPaulOfficial",
         "https://open.spotify.com/artist/2GHTzhhq2NyBqjfnpyXTme",
