@@ -173,9 +173,15 @@ const csRaw: HomeContent = {
     shareText: "Příručka zdarma: Jak se chovat bezpečně v přítomnosti žraloků 🦈",
     reads: [
       {
+        href: "/respect-the-locals-etika-potapeni",
+        title: "Respect the Locals: 10 pravidel",
+        text: "Nesahej, nekrmi, nic neodnášej. Jak být dobrý host pod vodou i na cestách, podle Green Fins a WWF. Novinka.",
+        go: "Číst článek",
+      },
+      {
         href: "/prvni-pomoc-kousnuti-zralokem",
         title: "Kousnutí žralokem: první pomoc",
-        text: "Tlak na ránu, škrtidlo, teplo, nemocnice. 8 kroků podle DAN a nových pokynů z roku 2025. Novinka.",
+        text: "Tlak na ránu, škrtidlo, teplo, nemocnice. 8 kroků podle DAN a nových pokynů z roku 2025.",
         go: "Číst článek",
       },
       {
@@ -446,9 +452,15 @@ export const en: HomeContent = {
     shareText: "Free shark safety guide 🦈",
     reads: [
       {
+        href: "/en/respect-the-locals-diving-ethics",
+        title: "Respect the Locals: 10 rules",
+        text: "Don't touch, don't feed, take nothing. How to be a good guest underwater and on the road, based on Green Fins and WWF. New.",
+        go: "Read the article",
+      },
+      {
         href: "/en/shark-bite-first-aid",
         title: "Shark bite first aid: 8 steps",
-        text: "Pressure, tourniquet, warmth, hospital. Based on DAN and the 2025 guidelines. New.",
+        text: "Pressure, tourniquet, warmth, hospital. Based on DAN and the 2025 guidelines.",
         go: "Read the article",
       },
       {

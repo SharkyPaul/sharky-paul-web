@@ -27,6 +27,7 @@ export const hubCs: HubContent = {
     title: "Bezpečně u moře",
     items: [
       { href: "/co-delat-kdyz-potkas-zraloka", title: "Co dělat, když potkáš žraloka: 7 kroků", desc: "Žralok při potápění nebo šnorchlování? Zachovej klid, sleduj ho a plynule opusť vodu. Krok za krokem podle Florida Museum a NSW SharkSmart: znaky vzrušení." },
+      { href: "/respect-the-locals-etika-potapeni", title: "Respect the Locals: etika potápění a cestování v 10 pravidlech", desc: "Jak se chovat k žralokům, želvám a korálům i k lidem u moře: nesahat, nekrmit, nic neodnášet, krém bez chemie, bójka místo kotvy. Podle Green Fins a WWF." },
       { href: "/prvni-pomoc-kousnuti-zralokem", title: "Kousnutí žralokem: první pomoc v 8 krocích", desc: "Co dělat po kousnutí žralokem: volej 112 (Egypt 123), tlač na ránu, kdy a kam nasadit škrtidlo a proč k lékaři i s malou ránou. Podle DAN a nových pokynů 2025." },
       { href: "/nebezpecna-morska-zvirata-egypt", title: "Nebezpečná zvířata v Egyptě: první pomoc", desc: "Na co v Egyptě šlapeš: odranec, perutýn, rejnok, ježovky, ohnivý korál, homolice a muréna. Jak se jim vyhnout u pláže v Rudém moři a první pomoc podle DAN." },
       { href: "/snorchlovani-rude-more", title: "Šnorchlování v Rudém moři bezpečně: 9 pravidel", desc: "Jak bezpečně šnorchlovat v Egyptě a Rudém moři: parťák, proud, varovné signály, celoobličejová maska, lodě a útes. Pravidla podle DAN a NOAA." },
@@ -78,6 +79,7 @@ export const hubEn: HubContent = {
     title: "Stay safe by the sea",
     items: [
       { href: "/en/what-to-do-if-you-see-a-shark", title: "What to Do If You See a Shark: Snorkelling, Diving, Hammerheads", desc: "Saw a shark while snorkelling or diving? What to do step by step, what it means if a shark circles or bumps you, and how to behave around hammerheads. Based on Florida Museum and SharkSmart advice." },
+      { href: "/en/respect-the-locals-diving-ethics", title: "Respect the Locals: 10 Rules for Ethical Diving and Travel", desc: "How to treat sharks, turtles, coral and local people: don't touch, don't feed, take nothing, cover up, buoys not anchors. Based on Green Fins and WWF." },
       { href: "/en/shark-bite-first-aid", title: "Shark Bite First Aid: 8 Steps That Matter", desc: "What to do after a shark bite: call for help, press on the wound, when to use a tourniquet and why small bites need a doctor. Based on DAN and 2025 guidelines." },
       { href: "/en/dangerous-marine-animals-egypt", title: "Dangerous Marine Animals in Egypt: First Aid", desc: "What you step on in Egypt: stonefish, lionfish, stingrays, sea urchins, fire coral, cone snails and moray eels." },
       { href: "/en/red-sea-sharks", title: "Sharks of the Red Sea: 8 Species You May Meet in Egypt", desc: "Which sharks live in the Red Sea and where to see them in Egypt: oceanic whitetips at Elphinstone, hammerheads at Daedalus and the Brothers, grey reef sharks and threshers on offshore reefs." },

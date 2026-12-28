@@ -121,6 +121,7 @@ export const snorchlovaniCs: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Přečti si také",
   related: [
+    { label: "Respect the Locals: 10 pravidel pod vodou i na cestách", url: "/respect-the-locals-etika-potapeni" },
     { label: "Kousnutí žralokem: první pomoc v 8 krocích", url: "/prvni-pomoc-kousnuti-zralokem" },
     { label: "Šnorchlování v Egyptě: co si zabalit (checklist zdarma)", url: "/egypt" },
     { label: "Na co v Egyptě šlapeš – 7 nebezpečných zvířat u pláže", url: "/nebezpecna-morska-zvirata-egypt" },
@@ -229,6 +230,7 @@ export const snorchlovaniEn: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Also read",
   related: [
+    { label: "Respect the Locals: 10 rules for ethical diving and travel", url: "/en/respect-the-locals-diving-ethics" },
     { label: "Shark bite first aid: 8 steps", url: "/en/shark-bite-first-aid" },
     { label: "Dangerous marine animals on Egypt's beaches – what you step on", url: "/en/dangerous-marine-animals-egypt" },
     { label: "What to do if you see a shark – step by step", url: "/en/what-to-do-if-you-see-a-shark" },

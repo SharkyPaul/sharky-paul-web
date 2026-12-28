@@ -117,6 +117,7 @@ export const kousnutiCs: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Přečti si také",
   related: [
+    { label: "Respect the Locals: 10 pravidel pod vodou i na cestách", url: "/respect-the-locals-etika-potapeni" },
     { label: "Šnorchlování v Egyptě: co si zabalit (checklist zdarma)", url: "/egypt" },
     { label: "Co dělat, když potkáš žraloka – krok za krokem", url: "/co-delat-kdyz-potkas-zraloka" },
     { label: "Na co v Egyptě šlapeš: 7 nebezpečných zvířat a první pomoc", url: "/nebezpecna-morska-zvirata-egypt" },
@@ -223,6 +224,7 @@ export const kousnutiEn: StepContent = {
   guideUrl: "/prirucka",
   relatedTitle: "Also read",
   related: [
+    { label: "Respect the Locals: 10 rules for ethical diving and travel", url: "/en/respect-the-locals-diving-ethics" },
     { label: "What to do if you see a shark – step by step", url: "/en/what-to-do-if-you-see-a-shark" },
     { label: "Dangerous marine animals on Egypt's beaches", url: "/en/dangerous-marine-animals-egypt" },
     { label: "Safe snorkeling in the Red Sea: 9 rules", url: "/en/red-sea-snorkeling-safety" },
