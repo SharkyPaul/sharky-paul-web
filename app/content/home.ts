@@ -134,6 +134,7 @@ const csRaw: HomeContent = {
     creds: [
       "PADI Advanced Open Water Diver",
       "SDI Open Water Diver",
+      "Online kurz biologie žraloka bílého (Udemy, 2026)",
       "Kurz taktické první pomoci (THOR Tactical)",
       "Autor dvou příruček o oceánu",
     ],
@@ -413,6 +414,7 @@ export const en: HomeContent = {
     creds: [
       "PADI Advanced Open Water Diver",
       "SDI Open Water Diver",
+      "Online course in great white shark biology (Udemy, 2026)",
       "Tactical first-aid course (THOR Tactical)",
       "Author of two ocean guides",
     ],
