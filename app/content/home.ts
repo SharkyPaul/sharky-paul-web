@@ -134,7 +134,7 @@ const csRaw: HomeContent = {
     creds: [
       "PADI Advanced Open Water Diver",
       "SDI Open Water Diver",
-      "General Biology of The Great White Shark – Craig Anthony Ferreira (South African White Shark Research Institute)",
+      "General Biology of The Great White Shark – Craig Anthony Ferreira (South African Natural History Museum)",
       "Kurz taktické první pomoci (THOR Tactical)",
       "Autor dvou příruček o oceánu",
     ],
@@ -414,7 +414,7 @@ export const en: HomeContent = {
     creds: [
       "PADI Advanced Open Water Diver",
       "SDI Open Water Diver",
-      "General Biology of The Great White Shark – Craig Anthony Ferreira (South African White Shark Research Institute)",
+      "General Biology of The Great White Shark – Craig Anthony Ferreira (South African Natural History Museum)",
       "Tactical first-aid course (THOR Tactical)",
       "Author of two ocean guides",
     ],
